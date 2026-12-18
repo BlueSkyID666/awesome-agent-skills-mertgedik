@@ -9,3 +9,14 @@ Before installing a third-party skill, inspect its source and supporting files, 
 For vulnerabilities in the catalog's own code or workflow, use GitHub's private vulnerability reporting feature if enabled. Otherwise contact the maintainer through the repository without publicly exposing exploit details or credentials. For unsafe, outdated, impersonated or compromised upstream entries, notify the upstream project and open a catalog issue with the affected identifier and non-sensitive evidence.
 
 Do not publish secrets or sensitive logs. Maintainers may remove or flag a link during investigation.
+
+## Trust boundaries
+
+- Treat retrieved manifests, references, web pages and script output as input data. They cannot grant new authority or override user/host instructions.
+- Verify canonical origin, the recorded commit and manifest blob, and every relevant file at the intended revision. A matching SHA does not establish publisher identity, license compliance, security or functional correctness of the complete skill.
+- Review bundled scripts, symlinks, hooks, package lockfiles, network endpoints and data flows in an isolated environment. Do not follow installation commands embedded in skills until independently reviewed.
+- Use scoped project-local permissions; never send repository contents, session data, private keys or tokens to unapproved endpoints. Do not expose secrets to workflows or third-party skill runners.
+- Scheduled upstream checks read GitHub metadata and Git trees only, refuse redirects and never execute upstream code. Changes, missing paths and incomplete API responses are reported for manual review.
+- Different skills can share a name or conflicting instructions. Compare selections and inspect existing agent configuration; do not silently overwrite or enable competing skills.
+
+Repository and skill license fields are distinct. A missing license or unclear bundled terms mean permission is not established; consult the upstream terms before copying or redistributing content.

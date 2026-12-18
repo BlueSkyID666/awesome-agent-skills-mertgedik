@@ -1,0 +1,10 @@
+# Mobile development
+
+[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md)
+
+| Skill | What it helps with | Publisher | Reported installs |
+| --- | --- | --- | ---: |
+| [expo-data-fetching](https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-data-fetching/SKILL.md) ([verified revision](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-data-fetching/SKILL.md)) | Implement Expo network requests, cache, retries and offline data access. | [expo/skills](https://github.com/expo/skills) · first-party | [41.1K](https://skills.sh/expo/skills) (2026-12-18) |
+| [expo-native-ui](https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-native-ui/SKILL.md) ([verified revision](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-native-ui/SKILL.md)) | Build native mobile interfaces and responsive layouts in Expo. | [expo/skills](https://github.com/expo/skills) · first-party | [47.5K](https://skills.sh/expo/skills) (2026-12-18) |
+| [expo-upgrade](https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-upgrade/SKILL.md) ([verified revision](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-upgrade/SKILL.md)) | Upgrade Expo SDK releases and resolve dependency issues. | [expo/skills](https://github.com/expo/skills) · first-party | [40.8K](https://skills.sh/expo/skills) (2026-12-18) |
+| [react-native-architecture](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md) ([verified revision](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md)) | Architect React Native apps with navigation, native modules and offline sync. | [wshobson/agents](https://github.com/wshobson/agents) · community | [16.4K](https://skills.sh/wshobson/agents) (2026-12-18) |

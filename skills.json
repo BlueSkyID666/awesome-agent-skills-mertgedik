@@ -11,6 +11,10 @@
       "label": "AI & machine learning"
     },
     {
+      "id": "backend",
+      "label": "Backend development"
+    },
+    {
       "id": "automation",
       "label": "Browser & automation"
     },
@@ -27,8 +31,20 @@
       "label": "Data & analytics"
     },
     {
+      "id": "databases",
+      "label": "Databases"
+    },
+    {
       "id": "design",
       "label": "Design & user experience"
+    },
+    {
+      "id": "desktop",
+      "label": "Desktop development"
+    },
+    {
+      "id": "devtools",
+      "label": "Developer tools"
     },
     {
       "id": "documents",
@@ -39,8 +55,12 @@
       "label": "Education & mathematics"
     },
     {
-      "id": "engineering",
-      "label": "Science & engineering"
+      "id": "frontend",
+      "label": "Frontend development"
+    },
+    {
+      "id": "games",
+      "label": "Game development"
     },
     {
       "id": "marketing",
@@ -51,6 +71,10 @@
       "label": "Media & creative work"
     },
     {
+      "id": "mobile",
+      "label": "Mobile development"
+    },
+    {
       "id": "planning",
       "label": "Planning & product development"
     },
@@ -59,12 +83,24 @@
       "label": "Productivity & communication"
     },
     {
+      "id": "languages",
+      "label": "Programming languages"
+    },
+    {
       "id": "research",
       "label": "Research & knowledge"
     },
     {
+      "id": "engineering",
+      "label": "Science & engineering"
+    },
+    {
       "id": "security",
       "label": "Security & privacy"
+    },
+    {
+      "id": "architecture",
+      "label": "Software architecture"
     },
     {
       "id": "software",
@@ -81,6 +117,44 @@
   ],
   "skills": [
     {
+      "id": "angular/skills@angular-developer",
+      "name": "angular-developer",
+      "category": "frontend",
+      "description": "Develop Angular components, routing, reactivity, services and application architecture.",
+      "source": {
+        "repository": "angular/skills",
+        "repository_url": "https://github.com/angular/skills",
+        "skill_path": "angular-developer",
+        "skill_url": "https://github.com/angular/skills/blob/main/angular-developer/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2f19bafa4d6183acc7c5f1fd1af04cefb49e6771",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "34c46bc347b714bf6872d932c90fcda00a7b77c1"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "angular/skills@angular-new-app",
+      "name": "angular-new-app",
+      "category": "frontend",
+      "description": "Scaffold an Angular application with its CLI and modern defaults.",
+      "source": {
+        "repository": "angular/skills",
+        "repository_url": "https://github.com/angular/skills",
+        "skill_path": "angular-new-app",
+        "skill_url": "https://github.com/angular/skills/blob/main/angular-new-app/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "9a35a179d2bc1c7d38036996de732462d3b6888a",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "34c46bc347b714bf6872d932c90fcda00a7b77c1"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires node, npm, and access to the internet"
+    },
+    {
       "id": "anthropics/skills@algorithmic-art",
       "name": "algorithmic-art",
       "description": "Build generative artwork with adjustable visual parameters.",
@@ -92,7 +166,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "634f6fa42e4e697fa6afd293acd7fb8246574876",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -110,7 +185,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -128,7 +204,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -146,7 +223,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "7b446b48691ed450680cb45b3f48a53e40f037b4",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -164,7 +242,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a5a69839ef4a161131d80b6daef10037a9686f4a",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -182,7 +261,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a95379e1bb058bbca8c51edbd30de4d31ae4785b",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -200,7 +280,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -218,7 +299,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "56ea935b74f371bfeb4c7d3c19d5139df866e73b",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -236,7 +318,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -254,7 +337,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -272,7 +356,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6857031b6d9942039b9fe1871887910e8f5c5ff5",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -290,7 +375,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "65b3a402dbd09b8e83f9d637c6b553875189085c",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -308,7 +394,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "16660d8ceb77af47986bba1c9176c2ff3f287a91",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -326,7 +413,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "90dfceaf2ecdc191a4dcfb0069768a9560638998",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -344,7 +432,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "8b39b19f259b4216ecb07574741dd8eaa9863a07",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -362,7 +451,8 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
@@ -380,10 +470,68 @@
         "skill_url": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "419ecd344b776826107eef93a9727af3772cb755",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "clickhouse/agent-skills@chdb-sql",
+      "name": "chdb-sql",
+      "category": "databases",
+      "description": "Query local files and remote data sources using embedded ClickHouse SQL in Python.",
+      "source": {
+        "repository": "ClickHouse/agent-skills",
+        "repository_url": "https://github.com/ClickHouse/agent-skills",
+        "skill_path": "skills/chdb-sql",
+        "skill_url": "https://github.com/ClickHouse/agent-skills/blob/main/skills/chdb-sql/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "efe39d7cc8f8164a419cb2c93595f423b8e75aa2",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "1b0fead245915cea4521b5dd1afc880401e32dfa"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": "Requires Python 3.9+, macOS or Linux. pip install chdb."
+    },
+    {
+      "id": "clickhouse/agent-skills@clickhouse-architecture-advisor",
+      "name": "clickhouse-architecture-advisor",
+      "category": "databases",
+      "description": "Select ClickHouse modeling and ingestion architectures for a workload.",
+      "source": {
+        "repository": "ClickHouse/agent-skills",
+        "repository_url": "https://github.com/ClickHouse/agent-skills",
+        "skill_path": "skills/clickhouse-architecture-advisor",
+        "skill_url": "https://github.com/ClickHouse/agent-skills/blob/main/skills/clickhouse-architecture-advisor/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c8516f71253cb81f7d58aab12885ac6ebd23727c",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "1b0fead245915cea4521b5dd1afc880401e32dfa"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "clickhouse/agent-skills@clickhouse-best-practices",
+      "name": "clickhouse-best-practices",
+      "category": "databases",
+      "description": "Review ClickHouse schema, query, ingestion and configuration decisions.",
+      "source": {
+        "repository": "ClickHouse/agent-skills",
+        "repository_url": "https://github.com/ClickHouse/agent-skills",
+        "skill_path": "skills/clickhouse-best-practices",
+        "skill_url": "https://github.com/ClickHouse/agent-skills/blob/main/skills/clickhouse-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "44515db9dc609aa44f1332c0a8014424782580e7",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "1b0fead245915cea4521b5dd1afc880401e32dfa"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
       "compatibility": null
     },
     {
@@ -398,7 +546,8 @@
         "skill_url": "https://github.com/cloudflare/skills/blob/main/skills/cloudflare/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "36e1fcef09dfd77bd084865e91c2b728f26b97fb",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "632f781b4a1f889050af7dbf70e83375135ba1ad"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -416,7 +565,8 @@
         "skill_url": "https://github.com/cloudflare/skills/blob/main/skills/workers-best-practices/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "8d9947d971b22f29c8b90b0758952e7a37672efa",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "632f781b4a1f889050af7dbf70e83375135ba1ad"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -434,7 +584,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ab-testing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "ca1746a81763ad6dfa73569f9eb6cee2f3ebb5f8",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -452,7 +603,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "34e685b81bf751eae90704d706fc79986a1402ef",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -470,7 +622,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "e569468a606408e3c714fda86d0d4c074be5c906",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -488,7 +641,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a59a8ae28f220a16fc53b4daf0c17b6df560bc76",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -506,7 +660,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/community-marketing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "336b9fb9af2d27e54c82f06ab47299c626cc9f1c",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -524,7 +679,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitor-profiling/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "c3bd80ad7cb4773820ffcec48009fe1c6607329c",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -542,7 +698,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "f873648acbc2a1fafabb2ed73bdbffe0d9ab21c7",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -560,7 +717,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6a502950696c69d6d264d889c9f78bad044963f6",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -578,7 +736,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6fb68214bda721ddeff6a63266ce6d0ceaddefc9",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -596,7 +755,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-plan/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "0b94a1d7ad3471f54495f14208c7cb667f437afd",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -614,7 +774,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-psychology/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "2eef4a749a132bcfea440e2d7693c435abf08ab9",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -632,7 +793,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "4d3e8cf4919fc174c3347b26234e3a25036d2580",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -650,7 +812,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "e6321381b7c75aaecad12d445117b977b2878487",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -668,7 +831,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/programmatic-seo/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "09a87f78a6f86e30a4333a7f7623425588b13961",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -686,7 +850,8 @@
         "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/seo-audit/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "9089bd523db050ae8355129360ee80abcea914dd",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
       },
       "publisher_type": "community",
       "license": null,
@@ -695,7 +860,7 @@
     {
       "id": "designed-by-ai/skills@design-mobile-apps",
       "name": "design-mobile-apps",
-      "description": "Design and manage mobile app screens with Sleek.",
+      "description": "Design mobile app screens through the Sleek design API.",
       "category": "design",
       "source": {
         "repository": "designed-by-ai/skills",
@@ -704,10 +869,110 @@
         "skill_url": "https://github.com/designed-by-ai/skills/blob/main/skills/design-mobile-apps/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "116bf08d1a7735d8e34bbadb93adc57f82ce1b99",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "f47b51b1bccec1eb6394709edd0230db0c32863f"
       },
       "publisher_type": "community",
       "license": null,
+      "compatibility": null,
+      "notes": "Requires external Sleek service authentication; review third-party data transfer and current upstream/registry security reports before use."
+    },
+    {
+      "id": "duckdb/duckdb-skills@convert-file",
+      "name": "convert-file",
+      "category": "data",
+      "description": "Convert datasets between Parquet, CSV, JSON and other formats with DuckDB.",
+      "source": {
+        "repository": "duckdb/duckdb-skills",
+        "repository_url": "https://github.com/duckdb/duckdb-skills",
+        "skill_path": "skills/convert-file",
+        "skill_url": "https://github.com/duckdb/duckdb-skills/blob/main/skills/convert-file/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "cfcbd116530483c56b02913e02da251b735c7b70",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Manifest declares Bash; review queries and external file/network access before use."
+    },
+    {
+      "id": "duckdb/duckdb-skills@query",
+      "name": "query",
+      "category": "databases",
+      "description": "Query local data files and attached DuckDB databases with SQL.",
+      "source": {
+        "repository": "duckdb/duckdb-skills",
+        "repository_url": "https://github.com/duckdb/duckdb-skills",
+        "skill_path": "skills/query",
+        "skill_url": "https://github.com/duckdb/duckdb-skills/blob/main/skills/query/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "abc8258a046fa8cd109bb37935c9d31047936c66",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Manifest declares Bash; review queries and external file/network access before use."
+    },
+    {
+      "id": "duckdb/duckdb-skills@spatial",
+      "name": "spatial",
+      "category": "data",
+      "description": "Analyze spatial files, distances and geographic joins in DuckDB.",
+      "source": {
+        "repository": "duckdb/duckdb-skills",
+        "repository_url": "https://github.com/duckdb/duckdb-skills",
+        "skill_path": "skills/spatial",
+        "skill_url": "https://github.com/duckdb/duckdb-skills/blob/main/skills/spatial/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "ea888a727eeded28256e51839d9473d9e3fa00c2",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Manifest declares Bash; review queries and external file/network access before use."
+    },
+    {
+      "id": "expo/skills@expo-data-fetching",
+      "name": "expo-data-fetching",
+      "category": "mobile",
+      "description": "Implement Expo network requests, cache, retries and offline data access.",
+      "source": {
+        "repository": "expo/skills",
+        "repository_url": "https://github.com/expo/skills",
+        "skill_path": "plugins/expo/skills/expo-data-fetching",
+        "skill_url": "https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-data-fetching/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "19c214e95dd7e061f39d0ee38970e683d5e2a967",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "expo/skills@expo-native-ui",
+      "name": "expo-native-ui",
+      "category": "mobile",
+      "description": "Build native mobile interfaces and responsive layouts in Expo.",
+      "source": {
+        "repository": "expo/skills",
+        "repository_url": "https://github.com/expo/skills",
+        "skill_path": "plugins/expo/skills/expo-native-ui",
+        "skill_url": "https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-native-ui/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "8d18f89a9f9074f9c24809cb6f5d29ab6676f635",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
       "compatibility": null
     },
     {
@@ -722,7 +987,27 @@
         "skill_url": "https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-router/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "37e6df8e7d046b2cd0ef0c29addf1ffe3e762704",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "expo/skills@expo-upgrade",
+      "name": "expo-upgrade",
+      "category": "mobile",
+      "description": "Upgrade Expo SDK releases and resolve dependency issues.",
+      "source": {
+        "repository": "expo/skills",
+        "repository_url": "https://github.com/expo/skills",
+        "skill_path": "plugins/expo/skills/expo-upgrade",
+        "skill_url": "https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-upgrade/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "fb75e458c7f6df417209b7bab2adb8d0f83dbda5",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "759923e0f388dbdab41d014a47fbf87a74bf6621"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -740,7 +1025,8 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/agents-md/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "bd92e4a9df47f63bd943bc3d5011da0b3d6e04ff",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -758,7 +1044,8 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/blog-writing-guide/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6c6d3624f2e4c6a2583f0a747faa0251c45764a4",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -776,7 +1063,8 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/code-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "621007b4da6639b9574e3e0a18054df73a5de807",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -794,7 +1082,8 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/code-simplifier/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a8c66eb86aa4902814a28192055acef2322257f9",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -812,7 +1101,8 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/doc-coauthoring/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "af42063d76699a7a77bba08ee874ad8a074df9ed",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -830,7 +1120,8 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/find-bugs/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "490a181b1a47537cd19eacbdd8f2c46740a268db",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -848,7 +1139,8 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/presentation-creator/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d1c97d718867fa012850d42d198b0b24edd3d4c0",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -866,10 +1158,258 @@
         "skill_url": "https://github.com/getsentry/skills/blob/main/skills/security-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "63d362f046e78729cd3ac563d20238b2da2e7392",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c6bfe453920f579a497019f3b03e8adbf182c32d"
       },
       "publisher_type": "first-party",
       "license": "LICENSE",
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@agent-supply-chain",
+      "name": "agent-supply-chain",
+      "category": "security",
+      "description": "Verify agent plugin integrity and dependency provenance.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/agent-supply-chain",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/agent-supply-chain/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d2cb8f86ddb91990bb7b777286e4c0872358b0b1",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@api-breaking-change-detector",
+      "name": "api-breaking-change-detector",
+      "category": "testing",
+      "description": "Identify contract drift between C# web APIs and JavaScript or TypeScript clients.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/api-breaking-change-detector",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/api-breaking-change-detector/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a238d0f7da007657a8eb84afd26d7d6bf2963a58",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@codeql",
+      "name": "codeql",
+      "category": "security",
+      "description": "Configure CodeQL code scanning and troubleshoot static analysis workflows.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/codeql",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/codeql/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "672075bba4c545159af38b511b2a1ecb28101ea9",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@create-quarkus-project",
+      "name": "create-quarkus-project",
+      "category": "backend",
+      "description": "Scaffold a Quarkus Java application with Maven or Gradle.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/create-quarkus-project",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/create-quarkus-project/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "67cd69e5e359504f3f8fd049a3e5e9ce55d9908f",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@csharp-async",
+      "name": "csharp-async",
+      "category": "languages",
+      "description": "Apply asynchronous programming patterns in C#.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/csharp-async",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/csharp-async/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "4dbe78b0b1d64272da25e1127830fcdbb31f9dc5",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@java-development",
+      "name": "java-development",
+      "category": "languages",
+      "description": "Develop plain Java projects using Maven or Gradle, modern JDK features and packaging.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/java-development",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/java-development/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "46fb99e91c1998bc9bedab7cb003b28ee67fdd80",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@java-hibernate-jpa",
+      "name": "java-hibernate-jpa",
+      "category": "databases",
+      "description": "Diagnose Hibernate and JPA entity mapping, fetching, caching and locking problems.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/java-hibernate-jpa",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/java-hibernate-jpa/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6d1927d389c3a97262052f872f44b65ce6dddbf5",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@java-springboot",
+      "name": "java-springboot",
+      "category": "backend",
+      "description": "Develop and review Spring Boot Java application features, APIs and integrations.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/java-springboot",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/java-springboot/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3729077eaf60351e7d4d7a46464e6f5d2797bd74",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@java-testcontainers",
+      "name": "java-testcontainers",
+      "category": "testing",
+      "description": "Write Java integration tests using Testcontainers and JUnit.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/java-testcontainers",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/java-testcontainers/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a024ca2a62a6acaa4ce2313944adb3dabf0a7f4c",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@kotlin-springboot",
+      "name": "kotlin-springboot",
+      "category": "backend",
+      "description": "Develop Spring Boot applications with Kotlin.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/kotlin-springboot",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/kotlin-springboot/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "7737e98b2b965fd12f3b1fa9ddd69ca474ba409a",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@multi-stage-dockerfile",
+      "name": "multi-stage-dockerfile",
+      "category": "cloud",
+      "description": "Build efficient container images across languages using multi-stage Dockerfiles.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/multi-stage-dockerfile",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/multi-stage-dockerfile/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "704382de43e25d889c671455cda076d0d28e71e5",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@postgresql-optimization",
+      "name": "postgresql-optimization",
+      "category": "databases",
+      "description": "Use PostgreSQL data types, extensions and advanced SQL capabilities.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/postgresql-optimization",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/postgresql-optimization/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "bddffb20a1b8ccef929978ac1d2039c2670388ae",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "github/awesome-copilot@spring-security",
+      "name": "spring-security",
+      "category": "security",
+      "description": "Configure and review Spring Security authentication and authorization.",
+      "source": {
+        "repository": "github/awesome-copilot",
+        "repository_url": "https://github.com/github/awesome-copilot",
+        "skill_path": "skills/spring-security",
+        "skill_url": "https://github.com/github/awesome-copilot/blob/main/skills/spring-security/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "10625b079ea48f5c735a252ccc929a2061588a41",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
+      },
+      "publisher_type": "community",
+      "license": null,
       "compatibility": null
     },
     {
@@ -884,7 +1424,8 @@
         "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "08e134ce7c2167ec0284f6f09bca5ee8d66eb7bd",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
       },
       "publisher_type": "community",
       "license": null,
@@ -902,7 +1443,8 @@
         "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-docs/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "f51b195031ea0b0d1b26cb548b1c5c1cdb82166f",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
       },
       "publisher_type": "community",
       "license": null,
@@ -920,7 +1462,8 @@
         "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-drive/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d4debbdb084c25e4b24b414fc817bdd0a8ba36ff",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
       },
       "publisher_type": "community",
       "license": null,
@@ -938,7 +1481,8 @@
         "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-forms/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "3a11a94e9e720a5d64cbe417413c2609f9fcdc94",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
       },
       "publisher_type": "community",
       "license": null,
@@ -956,7 +1500,8 @@
         "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "3423770e6e31c13e1f1ec2ecfa81dc911e9428ae",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
       },
       "publisher_type": "community",
       "license": null,
@@ -974,7 +1519,8 @@
         "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-sheets/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d713253dbd00de9a8bcaa8859f936f21eb156c41",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
       },
       "publisher_type": "community",
       "license": null,
@@ -992,9 +1538,124 @@
         "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-slides/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "afa06f97aead328589cc0a03d9f7f44746636f08",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
       },
       "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "hashicorp/agent-skills@aws-ami-builder",
+      "name": "aws-ami-builder",
+      "category": "cloud",
+      "description": "Build Amazon EC2 machine images using Packer.",
+      "source": {
+        "repository": "hashicorp/agent-skills",
+        "repository_url": "https://github.com/hashicorp/agent-skills",
+        "skill_path": "plugins/packer/skills/aws-ami-builder",
+        "skill_url": "https://github.com/hashicorp/agent-skills/blob/main/plugins/packer/skills/aws-ami-builder/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "df92487d72b0d17728df0cc31690b31d6120f026",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "hashicorp/agent-skills@provider-resources",
+      "name": "provider-resources",
+      "category": "cloud",
+      "description": "Implement Terraform provider resources, schemas, imports and acceptance tests.",
+      "source": {
+        "repository": "hashicorp/agent-skills",
+        "repository_url": "https://github.com/hashicorp/agent-skills",
+        "skill_path": "plugins/terraform/skills/provider-resources",
+        "skill_url": "https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/provider-resources/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "92a82c48dd0e0d1d55c6ef6a7092ee43a68e6f01",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+      },
+      "publisher_type": "first-party",
+      "license": "MPL-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "hashicorp/agent-skills@refactor-module",
+      "name": "refactor-module",
+      "category": "cloud",
+      "description": "Refactor large Terraform configurations into reusable modules.",
+      "source": {
+        "repository": "hashicorp/agent-skills",
+        "repository_url": "https://github.com/hashicorp/agent-skills",
+        "skill_path": "plugins/terraform/skills/refactor-module",
+        "skill_url": "https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/refactor-module/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d6339a30f9be58d58d4d4a1a98d6ef29e0e01753",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "hashicorp/agent-skills@terraform-policy",
+      "name": "terraform-policy",
+      "category": "cloud",
+      "description": "Write and test Terraform policy files and migrate Sentinel policies.",
+      "source": {
+        "repository": "hashicorp/agent-skills",
+        "repository_url": "https://github.com/hashicorp/agent-skills",
+        "skill_path": "plugins/terraform/skills/terraform-policy",
+        "skill_url": "https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/terraform-policy/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d424e9ad4d7fa91839d1b809cd85074aae0698f8",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+      },
+      "publisher_type": "first-party",
+      "license": "MPL-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "hashicorp/agent-skills@terraform-style-guide",
+      "name": "terraform-style-guide",
+      "category": "cloud",
+      "description": "Write and review Terraform HCL configurations using HashiCorp conventions.",
+      "source": {
+        "repository": "hashicorp/agent-skills",
+        "repository_url": "https://github.com/hashicorp/agent-skills",
+        "skill_path": "plugins/terraform/skills/terraform-style-guide",
+        "skill_url": "https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/terraform-style-guide/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "77610a87f56ba79e6003dcec8d82fd36fc5c6d51",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "hashicorp/agent-skills@terraform-test",
+      "name": "terraform-test",
+      "category": "testing",
+      "description": "Create Terraform module tests with fixtures, provider mocks and assertions.",
+      "source": {
+        "repository": "hashicorp/agent-skills",
+        "repository_url": "https://github.com/hashicorp/agent-skills",
+        "skill_path": "plugins/terraform/skills/terraform-test",
+        "skill_url": "https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/terraform-test/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2feebcc9f3c5b9e61a05119087f4fc328b9edf9f",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+      },
+      "publisher_type": "first-party",
       "license": null,
       "compatibility": null
     },
@@ -1010,7 +1671,8 @@
         "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "b56f8c5e5ecbe2b799c7ca21e94afcfb4d817c09",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c2c28794160d0334d085ead940a123a3c7a7db35"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1028,7 +1690,8 @@
         "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "8dc941f9715b0c9509e4964462d9a9a3c289c202",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c2c28794160d0334d085ead940a123a3c7a7db35"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1046,7 +1709,8 @@
         "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "c832739ad20b714e498478097851e8130ebdf897",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c2c28794160d0334d085ead940a123a3c7a7db35"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1064,7 +1728,8 @@
         "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "506d7cea85380595578060c4bfa957dd1ba34b69",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c2c28794160d0334d085ead940a123a3c7a7db35"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1082,7 +1747,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "7082a7dff3cc389078970bb8df77a8e91799b9d0",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1100,7 +1766,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/hf-mem/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d4dac3fd6a8901282affb33f2bf1892c71e24105",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": "mit",
@@ -1118,7 +1785,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-datasets/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "abafddcbe62bd6e549c095ee9ce23b921081fe22",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1136,7 +1804,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "638a69b1126dc7206974fc77899e5f83f5d3752b",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1154,7 +1823,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-papers/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "e65fc90acabc30208883238ec89a27c4cdc1b57e",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1172,7 +1842,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-trackio/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "df231aa06d661bf031aaad00dfa286ca83df4940",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1190,7 +1861,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/train-sentence-transformers/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "e7d1b49f0907be1d41aeed7b0b00dbb2df622643",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -1208,7 +1880,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/transformers-js/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "bc62aa1a63bc31ea9aea9456fed65b334e5010bd",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": "Apache-2.0",
@@ -1226,7 +1899,8 @@
         "skill_url": "https://github.com/huggingface/skills/blob/main/skills/trl-training/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "9046f03f975bcc061234266e70cb56ab43892526",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "a36995947892afcd42e27f168c9d9962f54ff273"
       },
       "publisher_type": "first-party",
       "license": "Apache-2.0",
@@ -1244,7 +1918,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/cantera/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "8c004860ef2cdf04ed4e43d654a134a1ec57b68a",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1262,7 +1937,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "b63b589d4d423969a63e032e62c2b74969147c1c",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT License",
@@ -1280,7 +1956,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/database-lookup/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "f5f3d4921ed5a0a205f07e643fbaf48fc39521f6",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1298,7 +1975,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/experimental-design/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "ee14f9ed795c791ac80e3ea946858d97d09c3e50",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT license",
@@ -1316,7 +1994,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geopandas/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "c8f1aa3a3912306b8df89805c6d63c697f27f827",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1334,7 +2013,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/lab-hardware-cad/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "1d925b978826579707c226ba3fff1e337f913443",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1352,7 +2032,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "5178dce6419cee412155e7b9dd523d5b2ef703f5",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT license",
@@ -1370,7 +2051,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/market-research-reports/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "b49b023b7a95b70d1c61e9cfa820d01ddb79ae83",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1388,7 +2070,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matplotlib/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d85bd0d9aab3f9be3240a0530100481cbaa194d6",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "https://github.com/matplotlib/matplotlib/tree/main/LICENSE",
@@ -1406,7 +2089,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d4f3c3e3b5c19fec2518d569ded7e37ac96a964b",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1424,7 +2108,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/polars/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "b72f1b0e334d889023f5524b99379ebe0f9821f1",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "https://github.com/pola-rs/polars/blob/main/LICENSE",
@@ -1442,7 +2127,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pybamm/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "65a59a45863c4b44235430ee147de14b34320313",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1460,7 +2146,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pycalphad/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "c10c2098f3386a2a4bef08e728a2b8b8b41f2667",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1478,7 +2165,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-grants/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "2c936ee59af1bf40481e073574e93636d857ba70",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT license",
@@ -1496,7 +2184,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-slides/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "54587177e2de11324f23f5985ff9d152fb998e03",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT license",
@@ -1514,7 +2203,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-visualization/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "44ea38c24fb5015535254bfd9b5ae9a856195408",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1532,7 +2222,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-writing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "446993fcd4716ae54ab74bc2a91e3bc5af5235c7",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1550,7 +2241,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "9e26cff8bd282c523b645719c817c1415e0ddb3f",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "BSD-3-Clause license",
@@ -1568,7 +2260,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/simpy/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "951601caa5bc475d2e3eadc3f2c11e2eaf59ed0c",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1586,7 +2279,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "4ea7453a12e63f0dbc31d7a47ed41fe3ff4c4c1a",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT license",
@@ -1604,7 +2298,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/sympy/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6eb0e837c3cf88c0b1a8107cfba3cbd18557d9e6",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "https://github.com/sympy/sympy/blob/master/LICENSE",
@@ -1622,7 +2317,8 @@
         "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/usfiscaldata/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a92c6cd02dc7e4bba3a57cea0653fb9c828d70da",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1640,7 +2336,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1658,7 +2355,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "3f63c8146dd2604b419c929e9876b90c30d410e9",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1676,7 +2374,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/diagnosing-bugs/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1694,7 +2393,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "310b16e0b7147a1f566921273829574c11e02b39",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1712,7 +2412,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "3947ff9c4ad980d14fc07fccbf659d47c114e81d",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1730,7 +2431,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "62b9efb6f991d1b229adee7506962f13ced0c499",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1748,7 +2450,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "d71825f2bcfb10e2f60ef00866952c9d28213584",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1766,7 +2469,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a639f12dd5978f3323f81161df96e80c209dc0fd",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1784,7 +2488,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1802,7 +2507,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/research/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1820,7 +2526,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1838,7 +2545,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "f99a4833485b8d9137aa0c85123e65b4aa1c583a",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1856,7 +2564,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/to-spec/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "3f52599ae2a4347aee5a07432c2707518e691a7f",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1874,7 +2583,8 @@
         "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
       },
       "publisher_type": "community",
       "license": null,
@@ -1892,7 +2602,8 @@
         "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-ai/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "9cc2c3349832276022b392b29df378df5510a647",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "97bc7786a040e9d0511379032614f7a2d24b3e25"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1910,7 +2621,8 @@
         "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-compliance/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "5f133e417691b7b4bf91ae44cc046c4d667821f2",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "97bc7786a040e9d0511379032614f7a2d24b3e25"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1928,7 +2640,8 @@
         "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "2065c17715b474d23663c8622741d05a313eac4c",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "97bc7786a040e9d0511379032614f7a2d24b3e25"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1946,7 +2659,8 @@
         "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-prepare/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "b4d729b52c946fa85c87ad758cb103fa5bcc53e3",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "97bc7786a040e9d0511379032614f7a2d24b3e25"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1964,7 +2678,8 @@
         "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-storage/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "41632d055b2effe33c75347636fc8bef55354cb9",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "97bc7786a040e9d0511379032614f7a2d24b3e25"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -1982,10 +2697,68 @@
         "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-validate/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "7aca2090d92c3bc4b7618b8ac702af306bb6325b",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "97bc7786a040e9d0511379032614f7a2d24b3e25"
       },
       "publisher_type": "first-party",
       "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "mongodb/agent-skills@mongodb-connection",
+      "name": "mongodb-connection",
+      "category": "databases",
+      "description": "Configure MongoDB driver connections, pooling, timeouts and retries.",
+      "source": {
+        "repository": "mongodb/agent-skills",
+        "repository_url": "https://github.com/mongodb/agent-skills",
+        "skill_path": "skills/mongodb-connection",
+        "skill_url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-connection/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "19622687e1e2f7028f3f9ff118676eeff38cf82b",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "8ac2ad547e92e29c2c4e4ceb692088a214e14967"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "mongodb/agent-skills@mongodb-query-optimizer",
+      "name": "mongodb-query-optimizer",
+      "category": "databases",
+      "description": "Identify MongoDB query and indexing performance improvements.",
+      "source": {
+        "repository": "mongodb/agent-skills",
+        "repository_url": "https://github.com/mongodb/agent-skills",
+        "skill_path": "skills/mongodb-query-optimizer",
+        "skill_url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-query-optimizer/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "22b235af7ce70e4de3edeba512c5477ed5eb471d",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "8ac2ad547e92e29c2c4e4ceb692088a214e14967"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": "Best with MongoDB MCP server. Uses collection-indexes and explain when the connection string works; uses Atlas Performance Advisor when Atlas API is configured. Without either, suggest indexes from query shape only. User creates indexes in Atlas or migrations unless tooling allows otherwise."
+    },
+    {
+      "id": "mongodb/agent-skills@mongodb-schema-design",
+      "name": "mongodb-schema-design",
+      "category": "databases",
+      "description": "Design MongoDB data models, document structures, indexes and migrations.",
+      "source": {
+        "repository": "mongodb/agent-skills",
+        "repository_url": "https://github.com/mongodb/agent-skills",
+        "skill_path": "skills/mongodb-schema-design",
+        "skill_url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-schema-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "fe83183326f0b9da4abf55bb72d9bffa50ff7687",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "8ac2ad547e92e29c2c4e4ceb692088a214e14967"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
       "compatibility": null
     },
     {
@@ -2000,7 +2773,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "742286abdee17f63de7dde95b3e665ab0ebea124",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2018,7 +2792,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2036,7 +2811,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "be75605981baf26ef0b1d450129894c8fbb92c52",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2054,7 +2830,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2072,7 +2849,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "46838cc9e893c06259e3bdad0fc2425b36242f15",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2090,7 +2868,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6c582179f7859f267ff34de225828f69dd208430",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2108,7 +2887,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2126,7 +2906,8 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "28c09bbf30026af83b23a6f51749f6cbbe65b7df",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
@@ -2144,11 +2925,112 @@
         "skill_url": "https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "publisher_type": "community",
       "license": null,
       "compatibility": null
+    },
+    {
+      "id": "openai/skills@aspnet-core",
+      "name": "aspnet-core",
+      "category": "backend",
+      "description": "Develop ASP.NET Core web apps, APIs, authentication and deployment.",
+      "source": {
+        "repository": "openai/skills",
+        "repository_url": "https://github.com/openai/skills",
+        "skill_path": "skills/.curated/aspnet-core",
+        "skill_url": "https://github.com/openai/skills/blob/main/skills/.curated/aspnet-core/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c71ed6e705c44038fbcd2e37a3e12c3a81683fdf",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "49f948faa9258a0c61caceaf225e179651397431"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Published for Codex; check host-specific tooling and bundled license before use."
+    },
+    {
+      "id": "openai/skills@cli-creator",
+      "name": "cli-creator",
+      "category": "devtools",
+      "description": "Build structured command-line interfaces from existing tools and APIs for Codex.",
+      "source": {
+        "repository": "openai/skills",
+        "repository_url": "https://github.com/openai/skills",
+        "skill_path": "skills/.curated/cli-creator",
+        "skill_url": "https://github.com/openai/skills/blob/main/skills/.curated/cli-creator/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "60e5a9a03f89cf66a60aa798bfc6f3c3fa5ed8c4",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "49f948faa9258a0c61caceaf225e179651397431"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Published for Codex; check host-specific tooling and bundled license before use."
+    },
+    {
+      "id": "openai/skills@jupyter-notebook",
+      "name": "jupyter-notebook",
+      "category": "data",
+      "description": "Create and edit Jupyter notebooks for analysis and experiments.",
+      "source": {
+        "repository": "openai/skills",
+        "repository_url": "https://github.com/openai/skills",
+        "skill_path": "skills/.curated/jupyter-notebook",
+        "skill_url": "https://github.com/openai/skills/blob/main/skills/.curated/jupyter-notebook/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e1d1748cac9e9313c8229763751714628d1f6853",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "49f948faa9258a0c61caceaf225e179651397431"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Published for Codex; check host-specific tooling and bundled license before use."
+    },
+    {
+      "id": "openai/skills@security-threat-model",
+      "name": "security-threat-model",
+      "category": "security",
+      "description": "Identify assets, trust boundaries, abuse paths and mitigations in a repository.",
+      "source": {
+        "repository": "openai/skills",
+        "repository_url": "https://github.com/openai/skills",
+        "skill_path": "skills/.curated/security-threat-model",
+        "skill_url": "https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "abd3c1c95d49c4e0e0664f198f4bf168c6291aec",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "49f948faa9258a0c61caceaf225e179651397431"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Published for Codex; check host-specific tooling and bundled license before use."
+    },
+    {
+      "id": "openai/skills@winui-app",
+      "name": "winui-app",
+      "category": "desktop",
+      "description": "Develop Windows desktop apps with WinUI 3, C# and Windows App SDK.",
+      "source": {
+        "repository": "openai/skills",
+        "repository_url": "https://github.com/openai/skills",
+        "skill_path": "skills/.curated/winui-app",
+        "skill_url": "https://github.com/openai/skills/blob/main/skills/.curated/winui-app/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "28e67e8677f0ab74ac921ec85dd80888f7d53fa7",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "49f948faa9258a0c61caceaf225e179651397431"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null,
+      "notes": "Published for Codex; check host-specific tooling and bundled license before use."
     },
     {
       "id": "remotion-dev/skills@remotion-best-practices",
@@ -2162,7 +3044,8 @@
         "skill_url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-best-practices/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "a2cc76c821effcb1e2d92e595eb6ded191502b27",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2180,7 +3063,8 @@
         "skill_url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "66093e0a0f8d9268094c1a4b38c04419b787ca89",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c9be0e931b7930f7d02126d04774d904c381e7d7"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2198,7 +3082,8 @@
         "skill_url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best-practices/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6400792389dfcc82c81953054e546bd72ebcd259",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c9be0e931b7930f7d02126d04774d904c381e7d7"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -2216,7 +3101,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/audit-context-building/skills/audit-context-building/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "5f25f70751c688685e22f40ddae125d9411d2b77",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2234,7 +3120,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/differential-review/skills/differential-review/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "536e9258092876017b098f1712a92e7d06bb1480",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2252,7 +3139,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/modern-cpp/skills/modern-cpp/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "eeb43ab697f52acd07e01ba986a034deb7638983",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2270,7 +3158,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/modern-python/skills/modern-python/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "cf5e416095b166547d383e96515377695827defd",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2288,7 +3177,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/open-sourcing/skills/open-sourcing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "39a73ebe36f5521f6d9057a0be7a76279463dbba",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2306,7 +3196,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "1cc39d8d8cba5955bf9c8d7c9a2aef348722a55e",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2324,7 +3215,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "83affaaf2841182c5eb610338256f7f540b270aa",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2342,7 +3234,8 @@
         "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/writing-lean-proofs/skills/writing-lean-proofs/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "b81ac8009576ae1c7c74c00563ce64f7e0383a71",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2360,7 +3253,8 @@
         "skill_url": "https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ed013c7919d514160a27a821e76874c12e7177ad"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2378,7 +3272,8 @@
         "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/deploy-to-vercel/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "f3bb68ba31294f0edf81fdb326ddc2666a24e0e0",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2396,7 +3291,8 @@
         "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/composition-patterns/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "c254967f2c09fab17a8c2f123a4f1d55d95a4eae",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -2414,7 +3310,8 @@
         "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/vercel-optimize/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "c8a6d6d7075b2cc3f7921da89de86e6926f78985",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2432,7 +3329,8 @@
         "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "f5a51b96071cb285913badc2376c2aa56d9124a7",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
       },
       "publisher_type": "first-party",
       "license": "MIT",
@@ -2450,7 +3348,8 @@
         "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "6e67f6e080d104973fe89a7903464c74d980edca",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2468,7 +3367,8 @@
         "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/writing-guidelines/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "63facf310252a990d154bed12b3dcdd295ba771a",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
       },
       "publisher_type": "first-party",
       "license": null,
@@ -2486,18 +3386,523 @@
         "skill_url": "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "00abfade80501c39f98be417e03e062ca4f97123",
-        "verified_on": "2026-12-18"
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "97dc068369c333513f644050f39315cb745d73d4"
       },
       "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "vuejs-ai/skills@vue-best-practices",
+      "name": "vue-best-practices",
+      "category": "frontend",
+      "description": "Develop Vue 3 applications with the Composition API, TypeScript and SSR.",
+      "source": {
+        "repository": "vuejs-ai/skills",
+        "repository_url": "https://github.com/vuejs-ai/skills",
+        "skill_path": "skills/vue-best-practices",
+        "skill_url": "https://github.com/vuejs-ai/skills/blob/main/skills/vue-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "5db46bfc641d23b0c3cde3d8886cd3453e07c61d",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "vuejs-ai/skills@vue-pinia-best-practices",
+      "name": "vue-pinia-best-practices",
+      "category": "frontend",
+      "description": "Organize reactive state and stores with Pinia.",
+      "source": {
+        "repository": "vuejs-ai/skills",
+        "repository_url": "https://github.com/vuejs-ai/skills",
+        "skill_path": "skills/vue-pinia-best-practices",
+        "skill_url": "https://github.com/vuejs-ai/skills/blob/main/skills/vue-pinia-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "8b940b7bbd737ca0ec51d299b8b8f92f652d3133",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "vuejs-ai/skills@vue-testing-best-practices",
+      "name": "vue-testing-best-practices",
+      "category": "testing",
+      "description": "Test Vue components and applications with Vitest and Playwright.",
+      "source": {
+        "repository": "vuejs-ai/skills",
+        "repository_url": "https://github.com/vuejs-ai/skills",
+        "skill_path": "skills/vue-testing-best-practices",
+        "skill_url": "https://github.com/vuejs-ai/skills/blob/main/skills/vue-testing-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c600b529219af11ff551f34865bdc0e7c6ef8fd8",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@airflow-dag-patterns",
+      "name": "airflow-dag-patterns",
+      "category": "data",
+      "description": "Build and test Apache Airflow data orchestration workflows.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/data-engineering/skills/airflow-dag-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d246d1023992b02299bc98a22b94c607e86f327c",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@api-design-principles",
+      "name": "api-design-principles",
+      "category": "architecture",
+      "description": "Design REST and GraphQL APIs and review interface contracts.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/backend-development/skills/api-design-principles",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/api-design-principles/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e914fb423af914a6213a72ea537df179a7768233",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@architecture-decision-records",
+      "name": "architecture-decision-records",
+      "category": "writing",
+      "description": "Document architectural decisions and their rationale using ADRs.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/documentation-generation/skills/architecture-decision-records",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/architecture-decision-records/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c3170c4044880480f2c4c0ee8f2b3b3df1006f31",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@architecture-patterns",
+      "name": "architecture-patterns",
+      "category": "architecture",
+      "description": "Apply clean, hexagonal and domain-driven architecture to backend systems.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/backend-development/skills/architecture-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/architecture-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d893cabeab6a84c17bd0dd4ea9f56b3c4d02c0f5",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@data-storytelling",
+      "name": "data-storytelling",
+      "category": "business",
+      "description": "Communicate analytical findings through context, visualizations and narratives.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/business-analytics/skills/data-storytelling",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/data-storytelling/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "5980d01b4c75614e595622a053385de58f8b2647",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@dbt-transformation-patterns",
+      "name": "dbt-transformation-patterns",
+      "category": "data",
+      "description": "Develop dbt models, incremental transformations and data tests.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/data-engineering/skills/dbt-transformation-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a893b4dff7521a5935c926825bd952ed04753e72",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@distributed-tracing",
+      "name": "distributed-tracing",
+      "category": "cloud",
+      "description": "Trace distributed service requests with Jaeger or Tempo.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/observability-monitoring/skills/distributed-tracing",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2ae052f1f640f4302eefda0720243af477f99781",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@fastapi-templates",
+      "name": "fastapi-templates",
+      "category": "backend",
+      "description": "Structure FastAPI services with async handlers, dependency injection and error handling.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/api-scaffolding/skills/fastapi-templates",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "1ffd432713bc74c535792bce7ba5d5b27b4da95e",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@gitops-workflow",
+      "name": "gitops-workflow",
+      "category": "cloud",
+      "description": "Set up declarative Kubernetes delivery using Argo CD or Flux.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/kubernetes-operations/skills/gitops-workflow",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "1e243b0e2aba82d4889d5cb2d7ca5bd5deb3d07c",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@go-concurrency-patterns",
+      "name": "go-concurrency-patterns",
+      "category": "languages",
+      "description": "Implement Go goroutines, channels, worker pools and race-safe concurrency.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/systems-programming/skills/go-concurrency-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "fc7af5d97cb508ddd04d0e19985cca6e5ed2ff65",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@godot-gdscript-patterns",
+      "name": "godot-gdscript-patterns",
+      "category": "games",
+      "description": "Develop Godot 4 games using GDScript, signals and scenes.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/game-development/skills/godot-gdscript-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "90377a7ef3db23bd6757a407c56e29225ac5646d",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@helm-chart-scaffolding",
+      "name": "helm-chart-scaffolding",
+      "category": "cloud",
+      "description": "Organize Helm charts and reusable Kubernetes configuration.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/kubernetes-operations/skills/helm-chart-scaffolding",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "34880d40ee13f819a21e28558c5c3171a2048a41",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@k8s-manifest-generator",
+      "name": "k8s-manifest-generator",
+      "category": "cloud",
+      "description": "Write Kubernetes deployment, service and configuration manifests.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/kubernetes-operations/skills/k8s-manifest-generator",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "72baa433b77930609595d997ef799260bc4a2464",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@nodejs-backend-patterns",
+      "name": "nodejs-backend-patterns",
+      "category": "backend",
+      "description": "Build Node.js Express or Fastify APIs and backend services.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/javascript-typescript/skills/nodejs-backend-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "516bae620afc0afa257fed08e3def7549e6a33fb",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@python-packaging",
+      "name": "python-packaging",
+      "category": "devtools",
+      "description": "Package Python libraries and command-line tools for distribution.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/python-development/skills/python-packaging",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-packaging/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c594b06b0dad18178133aab80fdc18f0bc719a31",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@python-type-safety",
+      "name": "python-type-safety",
+      "category": "languages",
+      "description": "Use Python type annotations, protocols, generics and static type checkers.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/python-development/skills/python-type-safety",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-type-safety/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "cce23771e21618d659eba1f7e8b1cd4e75926b0f",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@react-native-architecture",
+      "name": "react-native-architecture",
+      "category": "mobile",
+      "description": "Architect React Native apps with navigation, native modules and offline sync.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/frontend-mobile-development/skills/react-native-architecture",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e31619d62742b781fccf6064806664e8b2889cbe",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@rust-async-patterns",
+      "name": "rust-async-patterns",
+      "category": "languages",
+      "description": "Build asynchronous Rust systems with Tokio and concurrent patterns.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/systems-programming/skills/rust-async-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/rust-async-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "fb69c5861e57788ba59f1f1f767d6099345007f6",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@screen-reader-testing",
+      "name": "screen-reader-testing",
+      "category": "testing",
+      "description": "Test web interfaces with VoiceOver, NVDA and JAWS screen readers.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/accessibility-compliance/skills/screen-reader-testing",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "8d6c003befb793a0fc298fd96e42cc60f175b7e8",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@slo-implementation",
+      "name": "slo-implementation",
+      "category": "cloud",
+      "description": "Define reliability objectives, indicators, alerting and error budgets.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/observability-monitoring/skills/slo-implementation",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "68e6ac66660436a7d3ff5524bbfbe67d1464e511",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@spark-optimization",
+      "name": "spark-optimization",
+      "category": "data",
+      "description": "Optimize Apache Spark processing, partitions, caching and memory.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/data-engineering/skills/spark-optimization",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/spark-optimization/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "74a58b10e13f7ac9f2917ec4eb11160a3b59ad4b",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@unity-ecs-patterns",
+      "name": "unity-ecs-patterns",
+      "category": "games",
+      "description": "Develop Unity data-oriented game systems with ECS, Jobs and Burst.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/game-development/skills/unity-ecs-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/unity-ecs-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "49af04e4a0c4cd411323b2a925180b072304b8a0",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "wshobson/agents@wcag-audit-patterns",
+      "name": "wcag-audit-patterns",
+      "category": "design",
+      "description": "Audit web accessibility and remediate WCAG 2.2 issues.",
+      "source": {
+        "repository": "wshobson/agents",
+        "repository_url": "https://github.com/wshobson/agents",
+        "skill_path": "plugins/accessibility-compliance/skills/wcag-audit-patterns",
+        "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "bcf7270dc7531db05421ad49761ae404d6be8034",
+        "verified_on": "2026-12-18",
+        "verified_commit_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      },
+      "publisher_type": "community",
       "license": null,
       "compatibility": null
     }
   ],
   "sources": [
     {
+      "repository": "angular/skills",
+      "repository_license": null,
+      "license_url": null
+    },
+    {
       "repository": "anthropics/skills",
       "repository_license": null,
       "license_url": null
+    },
+    {
+      "repository": "ClickHouse/agent-skills",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/ClickHouse/agent-skills/blob/main/LICENSE"
     },
     {
       "repository": "cloudflare/skills",
@@ -2515,6 +3920,11 @@
       "license_url": "https://github.com/designed-by-ai/skills/blob/main/LICENSE"
     },
     {
+      "repository": "duckdb/duckdb-skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/duckdb/duckdb-skills/blob/main/LICENSE"
+    },
+    {
       "repository": "expo/skills",
       "repository_license": "MIT",
       "license_url": "https://github.com/expo/skills/blob/main/LICENSE"
@@ -2525,9 +3935,19 @@
       "license_url": "https://github.com/getsentry/skills/blob/main/LICENSE"
     },
     {
+      "repository": "github/awesome-copilot",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/github/awesome-copilot/blob/main/LICENSE"
+    },
+    {
       "repository": "googleworkspace/cli",
       "repository_license": "Apache-2.0",
       "license_url": "https://github.com/googleworkspace/cli/blob/main/LICENSE"
+    },
+    {
+      "repository": "hashicorp/agent-skills",
+      "repository_license": "MPL-2.0",
+      "license_url": "https://github.com/hashicorp/agent-skills/blob/main/LICENSE"
     },
     {
       "repository": "heygen-com/hyperframes",
@@ -2555,9 +3975,19 @@
       "license_url": "https://github.com/microsoft/azure-skills/blob/main/LICENSE"
     },
     {
+      "repository": "mongodb/agent-skills",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/mongodb/agent-skills/blob/main/LICENSE"
+    },
+    {
       "repository": "obra/superpowers",
       "repository_license": "MIT",
       "license_url": "https://github.com/obra/superpowers/blob/main/LICENSE"
+    },
+    {
+      "repository": "openai/skills",
+      "repository_license": null,
+      "license_url": null
     },
     {
       "repository": "remotion-dev/skills",
@@ -2588,6 +4018,16 @@
       "repository": "vercel-labs/skills",
       "repository_license": "MIT",
       "license_url": "https://github.com/vercel-labs/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "vuejs-ai/skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/vuejs-ai/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "wshobson/agents",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/wshobson/agents/blob/main/LICENSE"
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Awesome Agent Skills adoption observations",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "repositories", "skills"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "repositories": {"type": "object", "additionalProperties": {"$ref": "#/$defs/repository"}},
+    "skills": {"type": "object", "additionalProperties": {"$ref": "#/$defs/skill"}}
+  },
+  "$defs": {
+    "count": {"type": "integer", "minimum": 0},
+    "precision": {"enum": ["exact", "display-rounded"]},
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stars", "forks", "precision", "source", "observed_on"],
+      "properties": {
+        "stars": {"$ref": "#/$defs/count"},
+        "forks": {"$ref": "#/$defs/count"},
+        "stars_display": {"type": "string"},
+        "forks_display": {"type": "string"},
+        "precision": {"$ref": "#/$defs/precision"},
+        "source": {"type": "string", "format": "uri"},
+        "observed_on": {"type": "string", "format": "date"},
+        "pushed_at": {"type": ["string", "null"], "format": "date-time"},
+        "archived": {"type": "boolean"},
+        "stars_change": {"type": "integer"},
+        "change_since": {"type": "string", "format": "date"}
+      },
+      "dependentRequired": {"stars_change": ["change_since"], "change_since": ["stars_change"]}
+    },
+    "skill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["installs", "precision", "provider", "source", "observed_on"],
+      "properties": {
+        "installs": {"$ref": "#/$defs/count"},
+        "installs_display": {"type": "string"},
+        "precision": {"$ref": "#/$defs/precision"},
+        "provider": {"const": "skills.sh"},
+        "source": {"type": "string", "format": "uri"},
+        "observed_on": {"type": "string", "format": "date"}
+      }
+    }
+  }
+}
