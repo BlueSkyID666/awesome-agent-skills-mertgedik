@@ -56,10 +56,10 @@
       "observed_on": "2026-12-18"
     },
     "googleworkspace/cli": {
-      "stars": 67000,
-      "forks": 10000,
-      "stars_display": "67k",
-      "forks_display": "10k",
+      "stars": 32800,
+      "forks": 2100,
+      "stars_display": "32.8k",
+      "forks_display": "2.1k",
       "precision": "display-rounded",
       "source": "https://github.com/googleworkspace/cli",
       "observed_on": "2026-12-18"
@@ -128,10 +128,10 @@
       "observed_on": "2026-12-18"
     },
     "supabase/agent-skills": {
-      "stars": 9700,
-      "forks": 1100,
-      "stars_display": "9.7k",
-      "forks_display": "1.1k",
+      "stars": 3200,
+      "forks": 307,
+      "stars_display": "3.2k",
+      "forks_display": "307",
       "precision": "display-rounded",
       "source": "https://github.com/supabase/agent-skills",
       "observed_on": "2026-12-18"
