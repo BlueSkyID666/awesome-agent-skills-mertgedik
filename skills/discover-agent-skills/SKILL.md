@@ -23,3 +23,7 @@ Use this directory as an independent discovery index, not an automatic trust aut
 ## Output
 
 For each discovered skill, include the qualified ID, reason it fits, upstream link, relevant observed metrics and compatibility or permission caveats. For installations additionally report the resolved commit, installed location and verification status. If no good match exists, say so.
+
+## Conflict and provenance checks
+
+The catalog records `source.verified_commit_sha` alongside the manifest blob SHA. Use that commit as a reproducible inspection reference; check the latest upstream separately and do not silently substitute altered content. If using the optional local query utility, `python scripts/catalog.py compare ID ID` flags possible name collisions and category overlap without installing anything. Compare the shortlist with the host's existing skills, tool permissions and instruction priorities. Treat potential conflicts as unresolved until reviewed. A listing never authorizes execution, network transfers, credential access or privileged actions.

@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import collections
+import html
 import datetime as dt
 import json
 import os
@@ -16,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "skills.json"
 METRICS = ROOT / "metrics.json"
+CATEGORY_DIR = ROOT / "docs" / "categories"
 README = ROOT / "README.md"
 REPO = "MertGedik35/awesome-agent-skills"
 NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -25,7 +28,13 @@ DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def load(path):
-    return json.loads(path.read_text(encoding="utf-8"))
+    def unique_pairs(pairs):
+        result = {}
+        for key, value in pairs:
+            check(key not in result, f"Duplicate JSON key: {key}")
+            result[key] = value
+        return result
+    return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_pairs)
 
 
 def save(path, obj):
@@ -40,7 +49,10 @@ def check(condition, message):
 
 
 def valid_date(value):
-    return isinstance(value, str) and DATE.fullmatch(value) and dt.date.fromisoformat(value)
+    try:
+        return isinstance(value, str) and bool(DATE.fullmatch(value)) and dt.date.fromisoformat(value) <= dt.datetime.now(dt.timezone.utc).date()
+    except ValueError:
+        return False
 
 
 def count_metric(obj, field):
@@ -48,15 +60,33 @@ def count_metric(obj, field):
     return type(value) is int and value >= 0
 
 
+def validate_display(metric, field, identity):
+    label = metric.get(field + "_display")
+    if label is None:
+        return
+    check(isinstance(label, str) and re.fullmatch(r"[0-9][0-9,]*(?:\.[0-9]+)?[kKmMbB]?", label), f"Invalid display count: {identity}")
+    from decimal import Decimal
+    suffix = label[-1].upper()
+    scale = {"K": 1000, "M": 1000000, "B": 1000000000}.get(suffix, 1)
+    check(scale == 1 or metric["precision"] == "display-rounded", f"Inconsistent precision: {identity}")
+    numeric = label[:-1] if scale != 1 else label
+    check(Decimal(numeric.replace(",", "")) * scale == metric[field], f"Display count mismatch: {identity}")
+
+
 def validate(catalog, metrics):
     check(catalog.get("schema_version") == metrics.get("schema_version") == "1.0.0", "Unsupported schema version")
     categories = catalog["categories"]
     category_ids = {c["id"] for c in categories}
     check(len(category_ids) == len(categories), "Duplicate categories")
+    check(len({c["label"].casefold() for c in categories}) == len(categories), "Duplicate category label")
     check(all(NAME.fullmatch(c["id"]) and c["label"].strip() for c in categories), "Invalid category")
     skills = catalog["skills"]
     ids = set()
+    paths = set()
+    blobs = set()
+    check(isinstance(catalog["description"], str) and bool(catalog["description"].strip()), "Invalid catalog description")
     used_repos = set()
+    repo_spellings = {}
     for s in skills:
         src = s["source"]
         repo = src["repository"]
@@ -68,34 +98,57 @@ def validate(catalog, metrics):
         check(identity not in ids, f"Duplicate skill: {identity}")
         ids.add(identity)
         used_repos.add(repo)
+        check(repo_spellings.setdefault(repo.lower(), repo) == repo, f"Duplicate repository spelling: {repo}")
         check(s["category"] in category_ids, f"Invalid category: {identity}")
         check(isinstance(s["description"], str) and 0 < len(s["description"]) <= 300, f"Invalid description: {identity}")
         check(s["publisher_type"] in {"first-party", "community"}, f"Invalid publisher type: {identity}")
         check(src["repository_url"] == f"https://github.com/{repo}", f"Invalid URL: {identity}")
         path = src["skill_path"]
-        check(isinstance(path, str) and path and not path.startswith("/") and all(p not in {"", ".", ".."} for p in path.split("/")), f"Invalid directory: {identity}")
+        check(isinstance(path, str) and path and not path.startswith("/") and all(re.fullmatch(r"[A-Za-z0-9_.-]+", p) and p not in {".", ".."} for p in path.split("/")), f"Invalid directory: {identity}")
         check(isinstance(src["ref"], str) and re.fullmatch(r"[A-Za-z0-9._/-]+", src["ref"]) and ".." not in src["ref"], f"Invalid ref: {identity}")
         check(uri == f"https://github.com/{repo}/blob/{src['ref']}/{path}/SKILL.md", f"Unexpected skill link: {identity}")
+        locator = (repo.lower(), src["ref"], path)
+        check(locator not in paths, f"Duplicate source path: {identity}")
+        paths.add(locator)
+        blob = src["verified_blob_sha"]
+        check(blob not in blobs, f"Duplicate manifest content: {identity}")
+        blobs.add(blob)
+        check(SHA.fullmatch(src["verified_commit_sha"]) is not None, f"Invalid verified commit: {identity}")
         check(SHA.fullmatch(src["verified_blob_sha"]) is not None and valid_date(src["verified_on"]), f"Invalid verification evidence: {identity}")
-        check(s.get("license") is None or isinstance(s["license"], str), f"Invalid license: {identity}")
-        check(s.get("compatibility") is None or isinstance(s["compatibility"], str), f"Invalid compatibility: {identity}")
+        check("license" in s and (s["license"] is None or isinstance(s["license"], str)), f"Invalid license: {identity}")
+        check("compatibility" in s and (s["compatibility"] is None or isinstance(s["compatibility"], str)), f"Invalid compatibility: {identity}")
     source_repos = [r["repository"] for r in catalog["sources"]]
+    for r in catalog["sources"]:
+        repo = r["repository"]
+        check(r["repository_license"] is None or isinstance(r["repository_license"], str), f"Invalid source license: {repo}")
+        url = r["license_url"]
+        check(url is None or (isinstance(url, str) and url.startswith(f"https://github.com/{repo}/blob/") and not any(c in url for c in "?#\\")), f"Unexpected source license URL: {repo}")
     check(len(set(source_repos)) == len(source_repos) and set(source_repos) == used_repos, "Source records do not match skills")
     for repo, m in metrics["repositories"].items():
         check(repo in used_repos, f"Orphan repository metric: {repo}")
         check(count_metric(m, "stars") and count_metric(m, "forks") and valid_date(m["observed_on"]), f"Invalid repository counts: {repo}")
         check(m["precision"] in {"exact", "display-rounded"}, f"Unknown precision: {repo}")
         check(m["source"] in {f"https://github.com/{repo}", f"https://api.github.com/repos/{repo}"}, f"Unexpected metric source: {repo}")
+        for key in ("stars", "forks"):
+            validate_display(m, key, repo)
+        check("stars_change" in m if "change_since" in m else "stars_change" not in m, f"Incomplete trend: {repo}")
+        if "stars_change" in m:
+            check(type(m["stars_change"]) is int and valid_date(m["change_since"]) and m["change_since"] < m["observed_on"] and m["precision"] == "exact", f"Invalid trend: {repo}")
+        if m.get("pushed_at"):
+            check(re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", m["pushed_at"]) is not None, f"Invalid update time: {repo}")
+            dt.datetime.fromisoformat(m["pushed_at"].replace("Z", "+00:00"))
     for identity, m in metrics["skills"].items():
         check(identity in ids, f"Orphan skill metric: {identity}")
         check(count_metric(m, "installs") and valid_date(m["observed_on"]), f"Invalid installs: {identity}")
         check(m["precision"] in {"exact", "display-rounded"} and m["provider"] == "skills.sh", f"Invalid install source: {identity}")
-        check(urllib.parse.urlsplit(m["source"]).hostname in {"skills.sh", "www.skills.sh"}, f"Unexpected metric provider: {identity}")
+        repo, name = identity.split("@")
+        check(m["source"] in {f"https://skills.sh/{repo}", f"https://skills.sh/{repo}/{name}"}, f"Unexpected metric provider or scope: {identity}")
+        validate_display(m, "installs", identity)
     return len(skills)
 
 
 def esc(value):
-    return str(value).replace("|", "\\|").replace("\n", " ")
+    return html.escape(str(value), quote=False).replace("|", "\\|").replace("\n", " ").replace("[", r"\[").replace("]", r"\]")
 
 
 def link_skill(skill):
@@ -122,8 +175,6 @@ def render(c, m):
     lines = [
         "# Awesome Agent Skills",
         "",
-        "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) "
-        "[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) "
         "[![Catalog checks](https://github.com/" + REPO + "/actions/workflows/catalog.yml/badge.svg)](https://github.com/" + REPO + "/actions/workflows/catalog.yml)",
         "",
         "**Discover useful Agent Skills, compare real adoption signals, and find the right capabilities for your next task.**",
@@ -154,7 +205,7 @@ def render(c, m):
         "",
         "## Browse by category",
         "",
-        " · ".join(f"[{cat['label']}](#{cat['label'].lower().replace(' & ', '--').replace(' ', '-')})" for cat in cats),
+        " · ".join(f"[{esc(cat['label'])}](docs/categories/{cat['id']}.md)" for cat in cats),
         "",
         "## Discover by adoption",
         "",
@@ -175,33 +226,29 @@ def render(c, m):
         "| Repository | Stars | Forks | Listed skills | Observed |",
         "| --- | ---: | ---: | ---: | --- |",
     ]
-    for repo in sorted(repos, key=lambda x: (x not in by_repo, -by_repo.get(x, {}).get("stars", 0), x.lower())):
+    counts = collections.Counter(s["source"]["repository"] for s in skills)
+    for repo in sorted(repos, key=lambda x: (x not in by_repo, -by_repo.get(x, {}).get("stars", 0), x.lower()))[:20]:
         metric = by_repo.get(repo, {})
-        lines.append(f"| [{repo}](https://github.com/{repo}) | {format_metric(metric, 'stars')} | {format_metric(metric, 'forks')} | {sum(s['source']['repository'] == repo for s in skills)} | {metric.get('observed_on', '—')} |")
+        lines.append(f"| [{repo}](https://github.com/{repo}) | {format_metric(metric, 'stars')} | {format_metric(metric, 'forks')} | {counts[repo]} | {metric.get('observed_on', '—')} |")
     lines += [
         "", "For current ecosystem-wide discovery beyond this selected catalog, see the [skills.sh live leaderboard](https://skills.sh/), including its trending view. To compare recent repository growth in this catalog, run the optional metrics refresh twice on different dates; no historical growth is invented.",
         "", "## Skill catalog", "",
         "First-party = published by the organization behind the relevant tool or collection. Community = independently maintained. A listed skill does not imply an audit, endorsement, or verified cross-host compatibility. Review the upstream license and runtime requirements.",
     ]
-    for cat in cats:
-        group = sorted((s for s in skills if s["category"] == cat["id"]), key=lambda s: (s["name"], s["id"]))
-        if not group:
-            continue
-        lines += ["", f"### {cat['label']}", "", "| Skill | What it helps with | Publisher | Installs |", "| --- | --- | --- | ---: |"]
-        for s in group:
-            repo = s["source"]["repository"]
-            owner = repo.split("/")[0]
-            kind = "First-party" if s["publisher_type"] == "first-party" else "Community"
-            lines.append(f"| {link_skill(s)} | {esc(s['description'])} | [{owner}](https://github.com/{repo}) · {kind} | {format_metric(by_skill.get(s['id']), 'installs')} |")
+
+    lines += ["", "Browse the complete category pages above. Each lists the original source, publisher type and dated install observation. For first-party skills, recent updates and trend sorting, use the local search below."]
     lines += [
         "", "## Machine-readable index", "",
-        "The catalog is a versioned JSON document. [skills.json](skills.json) contains identities, categories, upstream paths, manifest verification evidence and declared compatibility; [metrics.json](metrics.json) stores separate, attributed observations. [catalog.schema.json](catalog.schema.json) describes the index.",
+        "The catalog is a versioned JSON document. [skills.json](skills.json) contains identities, categories, upstream paths, manifest verification evidence and declared compatibility; [metrics.json](metrics.json) stores separate, attributed observations. [catalog.schema.json](catalog.schema.json) and [metrics.schema.json](metrics.schema.json) describe the data.",
         "", "Optional local search (Python 3.10+, no third-party packages):", "",
         "```bash",
         "python scripts/catalog.py search --category testing --sort installs",
         "python scripts/catalog.py search --query data --publisher first-party --json",
         "python scripts/catalog.py search --sort stars --limit 15",
         "python scripts/catalog.py search --sort updated --limit 15",
+        "python scripts/catalog.py search --publisher first-party --sort installs",
+        "python scripts/catalog.py search --sort trending --limit 15",
+        "python scripts/catalog.py search --query rust --json",
         "```",
         "",
         "## Standards and resources",
@@ -222,6 +269,31 @@ def render(c, m):
     return "\n".join(lines)
 
 
+def render_categories(c, m):
+    groups = collections.defaultdict(list)
+    for skill in c["skills"]:
+        groups[skill["category"]].append(skill)
+    pages = {}
+    for cat in c["categories"]:
+        lines = [f"# {cat['label']}", "", "[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md)", "",
+                 "| Skill | What it helps with | Publisher | Reported installs |",
+                 "| --- | --- | --- | ---: |"]
+        for s in sorted(groups[cat["id"]], key=lambda s: (s["name"], s["id"])):
+            repo = s["source"]["repository"]
+            metric = m["skills"].get(s["id"])
+            installs = format_metric(metric, "installs")
+            if metric:
+                installs += f" ({metric['observed_on']})"
+            description = esc(s["description"])
+            if s.get("notes"):
+                description += " **Note:** " + esc(s["notes"])
+            src = s["source"]
+            pinned = f"https://github.com/{repo}/blob/{src['verified_commit_sha']}/{src['skill_path']}/SKILL.md"
+            lines.append(f"| {link_skill(s)} ([verified revision]({pinned})) | {description} | [{repo}](https://github.com/{repo}) · {s['publisher_type']} | {installs} |")
+        pages[CATEGORY_DIR / f"{cat['id']}.md"] = "\n".join(lines) + "\n"
+    return pages
+
+
 def search(c, m, *, query="", category=None, publisher=None, sort="name", limit=20):
     tokens = query.lower().split()
     found = []
@@ -230,7 +302,7 @@ def search(c, m, *, query="", category=None, publisher=None, sort="name", limit=
             continue
         if publisher and s["publisher_type"] != publisher:
             continue
-        haystack = " ".join([s["name"], s["description"], s["source"]["repository"], s["category"]]).lower()
+        haystack = " ".join([s["name"], s["description"], s["source"]["repository"], s["category"], s.get("compatibility") or "", s.get("notes") or ""]).lower()
         if not all(t in haystack for t in tokens):
             continue
         found.append(dict(s, metrics={"repository": m["repositories"].get(s["source"]["repository"]), "skill": m["skills"].get(s["id"])}))
@@ -240,6 +312,8 @@ def search(c, m, *, query="", category=None, publisher=None, sort="name", limit=
         found = ranked(found, lambda s: (s["metrics"]["repository"] or {}).get("stars"))
     elif sort == "trending":
         found = ranked(found, lambda s: (s["metrics"]["repository"] or {}).get("stars_change"))
+    elif sort == "verified":
+        found.sort(key=lambda s: (s["source"]["verified_on"], s["id"]), reverse=True)
     elif sort == "updated":
         found.sort(key=lambda s: ((s["metrics"]["repository"] or {}).get("pushed_at") or "", s["id"]), reverse=True)
     else:
@@ -247,20 +321,33 @@ def search(c, m, *, query="", category=None, publisher=None, sort="name", limit=
     return found[:limit]
 
 
-def github_metrics(c, m):
-    """Refresh GitHub repo-level metrics only. Never send repository or project data elsewhere."""
-    token = os.environ.get("GITHUB_TOKEN")
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # A renamed source needs explicit review; never forward credentials.
+        return None
+
+
+def github_json(path, *, recursive=False):
+    check(path.startswith("/repos/") and not any(c in path for c in "\r\n?#\\"), "Unexpected GitHub API path")
     headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "awesome-agent-skills-catalog"}
+    token = os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = "Bearer " + token
+    req = urllib.request.Request("https://api.github.com" + path + ("?recursive=1" if recursive else ""), headers=headers)
+    with urllib.request.build_opener(NoRedirect()).open(req, timeout=30) as response:
+        data = response.read(32 * 1024 * 1024 + 1)
+        check(len(data) <= 32 * 1024 * 1024, "GitHub API response too large")
+        return json.loads(data)
+
+
+def github_metrics(c, m):
+    """Refresh GitHub repo-level metrics only. Never send repository or project data elsewhere."""
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     failures = 0
     for repo in sorted({s["source"]["repository"] for s in c["skills"]}):
         url = f"https://api.github.com/repos/{repo}"
         try:
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=30) as response:
-                data = json.load(response)
+            data = github_json("/repos/" + repo)
             check(data["full_name"].lower() == repo.lower(), "Source moved; review manually")
             old = m["repositories"].get(repo, {})
             fresh = {"stars": data["stargazers_count"], "forks": data["forks_count"],
@@ -288,16 +375,42 @@ def main():
     sub.add_parser("check", help="Validate data and verify generated README is current")
     sub.add_parser("generate", help="Validate data and regenerate README")
     sub.add_parser("refresh-github", help="Refresh repository-level stars/forks; retain failed snapshots")
+    compare = sub.add_parser("compare", help="Inspect selected skills and flag potential overlap (no installation)")
+    compare.add_argument("ids", nargs="+")
     q = sub.add_parser("search", help="Search by text and filter by category")
     q.add_argument("--query", default="")
     q.add_argument("--category")
     q.add_argument("--publisher", choices=["first-party", "community"])
-    q.add_argument("--sort", choices=["name", "installs", "stars", "updated", "trending"], default="name")
+    q.add_argument("--sort", choices=["name", "installs", "stars", "updated", "trending", "verified"], default="name")
     q.add_argument("--limit", default=20, type=int)
     q.add_argument("--json", action="store_true")
     args = p.parse_args()
     c, m = load(CATALOG), load(METRICS)
     total = validate(c, m)
+    if args.command == "compare":
+        records = {s["id"]: s for s in search(c, m, limit=total)}
+        selected = []
+        warnings = []
+        for identity in args.ids:
+            check(identity in records, f"Unknown skill: {identity}")
+            if identity in {s["id"] for s in selected}:
+                warnings.append(f"Duplicate selection: {identity}")
+                continue
+            selected.append(records[identity])
+        for i, a in enumerate(selected):
+            for b in selected[i + 1:]:
+                if a["name"] == b["name"]:
+                    warnings.append(f"Same manifest name; potential installation collision: {a['id']} / {b['id']}")
+                elif a["category"] == b["category"]:
+                    warnings.append(f"Same category; review potential redundancy: {a['id']} / {b['id']}")
+        for skill in selected:
+            src = skill["source"]
+            skill["verified_manifest_url"] = f"https://github.com/{src['repository']}/blob/{src['verified_commit_sha']}/{src['skill_path']}/SKILL.md"
+            if (skill["metrics"]["repository"] or {}).get("archived"):
+                warnings.append(f"Archived source: {skill['id']}")
+        print(json.dumps({"skills": selected, "warnings": warnings,
+                          "status": "review-required", "note": "Compatibility and conflicts require host-specific review; no files installed."}, indent=2, ensure_ascii=False))
+        return 0
     if args.command == "search":
         check(args.limit > 0, "Limit must be positive")
         check(args.category is None or args.category in {x["id"] for x in c["categories"]}, "Unknown category")
@@ -309,6 +422,12 @@ def main():
                 stars = (s["metrics"]["repository"] or {}).get("stars_display", "unknown")
                 installs = (s["metrics"]["skill"] or {}).get("installs_display", "unknown")
                 print(f"{s['id']}: {s['description']} | repo stars: {stars} | skill installs: {installs}")
+                repo_metric = s["metrics"]["repository"] or {}
+                if args.sort == "updated":
+                    print(f"  repo last push: {repo_metric.get('pushed_at') or 'unknown'}")
+                elif args.sort == "trending":
+                    change = repo_metric.get("stars_change")
+                    print(f"  repo star change: {change if change is not None else 'unknown'}; since {repo_metric.get('change_since', 'unknown')}")
                 print(f"  {s['source']['skill_url']}")
         return 0
     failures = 0
@@ -316,11 +435,17 @@ def main():
         failures = github_metrics(c, m)
         validate(c, m)
         save(METRICS, m)
-    readme = render(c, m)
+    generated = {README: render(c, m), **render_categories(c, m)}
     if args.command == "check":
-        check(README.exists() and README.read_text(encoding="utf-8") == readme, "README is stale; run generate")
+        for path, content in generated.items():
+            check(path.exists() and path.read_text(encoding="utf-8") == content, f"{path.name} is stale; run generate")
+        check(set(CATEGORY_DIR.glob("*.md")) == set(generated) - {README}, "Unexpected generated category pages")
     else:
-        README.write_text(readme, encoding="utf-8")
+        CATEGORY_DIR.mkdir(parents=True, exist_ok=True)
+        for path, content in generated.items():
+            path.write_text(content, encoding="utf-8")
+        for stale in set(CATEGORY_DIR.glob("*.md")) - set(generated):
+            stale.unlink()
     print(f"Validated {total} catalog entries across {len(c['sources'])} source repositories.")
     return 1 if failures else 0
 

@@ -35,3 +35,11 @@ Keep changes focused. The README is generated from source data; do not edit its 
 Maintainers verify provenance, format, relevance, category and obvious misleading or harmful claims. We do not assign subjective quality scores or imply every entry has been executed, audited or independently benchmarked. A skills.sh install count and a GitHub repository star count are different measurements; never add them together.
 
 Report a moved, archived, duplicated, misleading or concerning skill through an issue. Clearly disclose the relevant evidence, proposed change and whether you authored the skill.
+
+## Evidence and checks
+
+Record both the exact Git commit containing the manifest and its Git blob SHA (`source.verified_commit_sha`, `source.verified_blob_sha`). They identify different objects. A current branch link is useful for upstream discovery; the commit records the reviewed snapshot. Do not update the observed revision merely because a branch moves: inspect the changed manifest and requirements first.
+
+Use the direct skill listing or the repository's skill-specific rows as the source for install observations. Include provenance and precision; leave absent values unavailable. State any host or service-specific requirement if the manifest declares it, and flag relevant review concerns in `notes`.
+
+The category pages under `docs/categories/` are generated alongside the README. Run `python -m pip install -r requirements-dev.txt` for formal JSON Schema tests (optional for catalog consumers), then run the standard checks. The scheduled upstream check reports drift and unavailable sources without executing or silently updating skills. A failing upstream check is a review task rather than proof of malicious behavior.

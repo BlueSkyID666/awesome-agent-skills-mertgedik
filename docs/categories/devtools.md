@@ -1,0 +1,8 @@
+# Developer tools
+
+[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md)
+
+| Skill | What it helps with | Publisher | Reported installs |
+| --- | --- | --- | ---: |
+| [cli-creator](https://github.com/openai/skills/blob/main/skills/.curated/cli-creator/SKILL.md) ([verified revision](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cli-creator/SKILL.md)) | Build structured command-line interfaces from existing tools and APIs for Codex. **Note:** Published for Codex; check host-specific tooling and bundled license before use. | [openai/skills](https://github.com/openai/skills) · first-party | [3.8K](https://skills.sh/openai/skills) (2026-12-18) |
+| [python-packaging](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-packaging/SKILL.md) ([verified revision](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/python-development/skills/python-packaging/SKILL.md)) | Package Python libraries and command-line tools for distribution. | [wshobson/agents](https://github.com/wshobson/agents) · community | [14.3K](https://skills.sh/wshobson/agents) (2026-12-18) |

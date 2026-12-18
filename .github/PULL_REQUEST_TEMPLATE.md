@@ -13,3 +13,6 @@
 - [ ] Existing duplicate checked
 - [ ] Adoption metrics sourced and dated, or omitted
 - [ ] README regenerated and catalog checks pass
+- [ ] Full upstream commit recorded alongside the manifest blob SHA
+- [ ] Category pages regenerated and formal schema tests pass
+- [ ] No claim of security auditing or functional testing without evidence

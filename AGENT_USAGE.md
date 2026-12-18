@@ -24,7 +24,7 @@ The manifest has a stable qualified ID, a category and an upstream directory. A 
 npx skills add https://github.com/OWNER/REPO/tree/COMMIT/PATH --skill SKILL_NAME
 ```
 
-Replace the placeholders with verified values and select the intended project-local agent in the installer. Do not execute the placeholder command or globally install by default. A native loader/API or reviewed manual copy from the exact checkout can be used instead. If the source layout requires a vendor plugin, follow the original publisher's instructions and check its additional permissions before installation.
+Replace the placeholders with verified values and select the intended project-local agent in the installer. Review the installer itself and pin a trusted CLI release rather than executing an arbitrary downloaded version. The example is illustrative, not a tested installation command. Do not execute the placeholder command or globally install by default. A native loader/API or reviewed manual copy from the exact checkout can be used instead. If the source layout requires a vendor plugin, follow the original publisher's instructions and check its additional permissions before installation.
 
 5. Do not overwrite user files, edit global configuration, install unrelated dependencies, enable hooks, run third-party scripts or send data externally without the necessary user authorization.
 6. Record the qualified ID, resolved commit, installed path and reviewed permissions in the project's chosen tracking mechanism. Prefer a lockfile if supported.
@@ -35,3 +35,28 @@ When no installer is available or an installation cannot be authorized, present 
 ## Optional offline query utility
 
 Clone the catalog, then run `python scripts/catalog.py search --help` with Python 3.10+. It reads local JSON and does not install anything or execute upstream skills. JSON output carries the entry and its separate adoption observations. You may implement your own reader with any language.
+
+## Compare a shortlist and inspect the recorded revision
+
+```bash
+python scripts/catalog.py search --query "go concurrency" --category languages --json
+python scripts/catalog.py compare mattpocock/skills@code-review getsentry/skills@code-review
+```
+
+The comparison returns structured evidence and flags duplicate IDs, same-name installation collisions, overlapping categories, and archived sources. These are review prompts, not a claim that different names cannot conflict. Check the host's existing skill inventory, instruction priority, capability overlap, permissions and dependencies before enabling anything. A category can contain complementary skills.
+
+Each entry now records a verified upstream commit SHA in addition to its manifest blob SHA. Compare links to the observed revision for reference; verify the entire selected directory, including symlinks and nested files, before copying or enabling it. A pinned manifest alone cannot attest to the remaining files. Re-check the current source when new versions are needed.
+
+A skill can be copied into a temporary project-local staging directory for inspection, preserving its files and license without executing it. Never treat staging as activation. Host-specific locations and installation syntax depend on the actual agent; where a project-local supported directory does not exist, simply retain the verified source links.
+
+See [validation scope](VALIDATION.md) for what has and has not actually been tested.
+
+### Host documentation (examples, not required dependencies)
+
+| Agent host | Example project-local location | Reference |
+| --- | --- | --- |
+| Codex | `.agents/skills/` | [Skill authoring](https://developers.openai.com/codex/skills) |
+| Claude Code | `.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
+| GitHub Copilot in VS Code | `.github/skills/` | [Agent Skills reference](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) |
+
+Check the actual host version, supported directory and precedence rules before copying anything. Other hosts may choose different locations or require plugin packaging. No host is required for using the catalog.

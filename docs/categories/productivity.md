@@ -1,0 +1,11 @@
+# Productivity & communication
+
+[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md)
+
+| Skill | What it helps with | Publisher | Reported installs |
+| --- | --- | --- | ---: |
+| [gws-calendar](https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar/SKILL.md) ([verified revision](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-calendar/SKILL.md)) | Work with calendar events using the Workspace CLI. | [googleworkspace/cli](https://github.com/googleworkspace/cli) · community | [68.5K](https://skills.sh/googleworkspace/cli) (2026-12-18) |
+| [gws-drive](https://github.com/googleworkspace/cli/blob/main/skills/gws-drive/SKILL.md) ([verified revision](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-drive/SKILL.md)) | Work with Drive files and organization via the Google Workspace CLI. | [googleworkspace/cli](https://github.com/googleworkspace/cli) · community | [82.4K](https://skills.sh/googleworkspace/cli) (2026-12-18) |
+| [gws-forms](https://github.com/googleworkspace/cli/blob/main/skills/gws-forms/SKILL.md) ([verified revision](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-forms/SKILL.md)) | Manage forms through the Google Workspace CLI. | [googleworkspace/cli](https://github.com/googleworkspace/cli) · community | [46.5K](https://skills.sh/googleworkspace/cli) (2026-12-18) |
+| [gws-gmail](https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail/SKILL.md) ([verified revision](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail/SKILL.md)) | Carry out authorized Gmail operations through the CLI. | [googleworkspace/cli](https://github.com/googleworkspace/cli) · community | [90.9K](https://skills.sh/googleworkspace/cli) (2026-12-18) |
+| [handoff](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md) ([verified revision](https://github.com/mattpocock/skills/blob/61703f8f71d668e40369940cc95e0d758d02e67b/skills/productivity/handoff/SKILL.md)) | Summarize a session so another agent can resume work. | [mattpocock/skills](https://github.com/mattpocock/skills) · community | [1.3M](https://skills.sh/mattpocock/skills) (2026-12-18) |
