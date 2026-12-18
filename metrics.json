@@ -1,0 +1,1250 @@
+{
+  "schema_version": "1.0.0",
+  "repositories": {
+    "anthropics/skills": {
+      "stars": 209000,
+      "forks": 24500,
+      "stars_display": "209k",
+      "forks_display": "24.5k",
+      "precision": "display-rounded",
+      "source": "https://github.com/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "cloudflare/skills": {
+      "stars": 3700,
+      "forks": 397,
+      "stars_display": "3.7k",
+      "forks_display": "397",
+      "precision": "display-rounded",
+      "source": "https://github.com/cloudflare/skills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills": {
+      "stars": 67000,
+      "forks": 10000,
+      "stars_display": "67k",
+      "forks_display": "10k",
+      "precision": "display-rounded",
+      "source": "https://github.com/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "designed-by-ai/skills": {
+      "stars": 67,
+      "forks": 10,
+      "stars_display": "67",
+      "forks_display": "10",
+      "precision": "display-rounded",
+      "source": "https://github.com/designed-by-ai/skills",
+      "observed_on": "2026-12-18"
+    },
+    "expo/skills": {
+      "stars": 4400,
+      "forks": 303,
+      "stars_display": "4.4k",
+      "forks_display": "303",
+      "precision": "display-rounded",
+      "source": "https://github.com/expo/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills": {
+      "stars": 1300,
+      "forks": 79,
+      "stars_display": "1.3k",
+      "forks_display": "79",
+      "precision": "display-rounded",
+      "source": "https://github.com/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli": {
+      "stars": 67000,
+      "forks": 10000,
+      "stars_display": "67k",
+      "forks_display": "10k",
+      "precision": "display-rounded",
+      "source": "https://github.com/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "heygen-com/hyperframes": {
+      "stars": 110000,
+      "forks": 10200,
+      "stars_display": "110k",
+      "forks_display": "10.2k",
+      "precision": "display-rounded",
+      "source": "https://github.com/heygen-com/hyperframes",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills": {
+      "stars": 11500,
+      "forks": 833,
+      "stars_display": "11.5k",
+      "forks_display": "833",
+      "precision": "display-rounded",
+      "source": "https://github.com/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "K-Dense-AI/scientific-agent-skills": {
+      "stars": 60900,
+      "forks": 5300,
+      "stars_display": "60.9k",
+      "forks_display": "5.3k",
+      "precision": "display-rounded",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills": {
+      "stars": 351000,
+      "forks": 29800,
+      "stars_display": "351k",
+      "forks_display": "29.8k",
+      "precision": "display-rounded",
+      "source": "https://github.com/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "microsoft/azure-skills": {
+      "stars": 1700,
+      "forks": 289,
+      "stars_display": "1.7k",
+      "forks_display": "289",
+      "precision": "display-rounded",
+      "source": "https://github.com/microsoft/azure-skills",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers": {
+      "stars": 340000,
+      "forks": 30300,
+      "stars_display": "340k",
+      "forks_display": "30.3k",
+      "precision": "display-rounded",
+      "source": "https://github.com/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "remotion-dev/skills": {
+      "stars": 9700,
+      "forks": 1100,
+      "stars_display": "9.7k",
+      "forks_display": "1.1k",
+      "precision": "display-rounded",
+      "source": "https://github.com/remotion-dev/skills",
+      "observed_on": "2026-12-18"
+    },
+    "supabase/agent-skills": {
+      "stars": 9700,
+      "forks": 1100,
+      "stars_display": "9.7k",
+      "forks_display": "1.1k",
+      "precision": "display-rounded",
+      "source": "https://github.com/supabase/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills": {
+      "stars": 9000,
+      "forks": 802,
+      "stars_display": "9k",
+      "forks_display": "802",
+      "precision": "display-rounded",
+      "source": "https://github.com/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-browser": {
+      "stars": 56500,
+      "forks": 4000,
+      "stars_display": "56.5k",
+      "forks_display": "4k",
+      "precision": "display-rounded",
+      "source": "https://github.com/vercel-labs/agent-browser",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-skills": {
+      "stars": 36100,
+      "forks": 3200,
+      "stars_display": "36.1k",
+      "forks_display": "3.2k",
+      "precision": "display-rounded",
+      "source": "https://github.com/vercel-labs/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/skills": {
+      "stars": 44100,
+      "forks": 4000,
+      "stars_display": "44.1k",
+      "forks_display": "4k",
+      "precision": "display-rounded",
+      "source": "https://github.com/vercel-labs/skills",
+      "observed_on": "2026-12-18"
+    }
+  },
+  "skills": {
+    "anthropics/skills@algorithmic-art": {
+      "installs": 108200,
+      "installs_display": "108.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@brand-guidelines": {
+      "installs": 131900,
+      "installs_display": "131.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@canvas-design": {
+      "installs": 156300,
+      "installs_display": "156.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@claude-api": {
+      "installs": 91100,
+      "installs_display": "91.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@doc-coauthoring": {
+      "installs": 115200,
+      "installs_display": "115.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@docx": {
+      "installs": 241800,
+      "installs_display": "241.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@frontend-design": {
+      "installs": 1300000,
+      "installs_display": "1.3M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@internal-comms": {
+      "installs": 96600,
+      "installs_display": "96.6K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@mcp-builder": {
+      "installs": 159800,
+      "installs_display": "159.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@pdf": {
+      "installs": 254000,
+      "installs_display": "254.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@pptx": {
+      "installs": 281600,
+      "installs_display": "281.6K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@skill-creator": {
+      "installs": 467100,
+      "installs_display": "467.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@slack-gif-creator": {
+      "installs": 90700,
+      "installs_display": "90.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@theme-factory": {
+      "installs": 116500,
+      "installs_display": "116.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@web-artifacts-builder": {
+      "installs": 133100,
+      "installs_display": "133.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@webapp-testing": {
+      "installs": 237100,
+      "installs_display": "237.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "anthropics/skills@xlsx": {
+      "installs": 221100,
+      "installs_display": "221.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/anthropics/skills",
+      "observed_on": "2026-12-18"
+    },
+    "cloudflare/skills@cloudflare": {
+      "installs": 191700,
+      "installs_display": "191.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/cloudflare/skills",
+      "observed_on": "2026-12-18"
+    },
+    "cloudflare/skills@workers-best-practices": {
+      "installs": 178900,
+      "installs_display": "178.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/cloudflare/skills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@ab-testing": {
+      "installs": 108800,
+      "installs_display": "108.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@ai-seo": {
+      "installs": 193700,
+      "installs_display": "193.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@analytics": {
+      "installs": 118100,
+      "installs_display": "118.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@churn-prevention": {
+      "installs": 151000,
+      "installs_display": "151.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@community-marketing": {
+      "installs": 120100,
+      "installs_display": "120.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@competitor-profiling": {
+      "installs": 127800,
+      "installs_display": "127.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@content-strategy": {
+      "installs": 205800,
+      "installs_display": "205.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@copywriting": {
+      "installs": 293300,
+      "installs_display": "293.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@customer-research": {
+      "installs": 149500,
+      "installs_display": "149.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@marketing-plan": {
+      "installs": 101100,
+      "installs_display": "101.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@marketing-psychology": {
+      "installs": 204500,
+      "installs_display": "204.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@pricing": {
+      "installs": 115900,
+      "installs_display": "115.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@product-marketing": {
+      "installs": 121700,
+      "installs_display": "121.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@programmatic-seo": {
+      "installs": 184100,
+      "installs_display": "184.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "coreyhaines31/marketingskills@seo-audit": {
+      "installs": 289600,
+      "installs_display": "289.6K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/coreyhaines31/marketingskills",
+      "observed_on": "2026-12-18"
+    },
+    "expo/skills@expo-router": {
+      "installs": 40800,
+      "installs_display": "40.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/expo/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@agents-md": {
+      "installs": 8400,
+      "installs_display": "8.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@blog-writing-guide": {
+      "installs": 3800,
+      "installs_display": "3.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@code-review": {
+      "installs": 6200,
+      "installs_display": "6.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@code-simplifier": {
+      "installs": 9500,
+      "installs_display": "9.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@doc-coauthoring": {
+      "installs": 2500,
+      "installs_display": "2.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@find-bugs": {
+      "installs": 8400,
+      "installs_display": "8.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@presentation-creator": {
+      "installs": 3400,
+      "installs_display": "3.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "getsentry/skills@security-review": {
+      "installs": 27100,
+      "installs_display": "27.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/getsentry/skills",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli@gws-calendar": {
+      "installs": 68400,
+      "installs_display": "68.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli@gws-docs": {
+      "installs": 65700,
+      "installs_display": "65.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli@gws-drive": {
+      "installs": 82300,
+      "installs_display": "82.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli@gws-forms": {
+      "installs": 46400,
+      "installs_display": "46.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli@gws-gmail": {
+      "installs": 90800,
+      "installs_display": "90.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli@gws-sheets": {
+      "installs": 66200,
+      "installs_display": "66.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "googleworkspace/cli@gws-slides": {
+      "installs": 46700,
+      "installs_display": "46.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/googleworkspace/cli",
+      "observed_on": "2026-12-18"
+    },
+    "heygen-com/hyperframes@figma": {
+      "installs": 585900,
+      "installs_display": "585.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/heygen-com/hyperframes",
+      "observed_on": "2026-12-18"
+    },
+    "heygen-com/hyperframes@hyperframes": {
+      "installs": 2000000,
+      "installs_display": "2.0M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/heygen-com/hyperframes",
+      "observed_on": "2026-12-18"
+    },
+    "heygen-com/hyperframes@hyperframes-cli": {
+      "installs": 2000000,
+      "installs_display": "2.0M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/heygen-com/hyperframes",
+      "observed_on": "2026-12-18"
+    },
+    "heygen-com/hyperframes@slideshow": {
+      "installs": 677700,
+      "installs_display": "677.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/heygen-com/hyperframes",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@hf-cli": {
+      "installs": 4200,
+      "installs_display": "4.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@hf-mem": {
+      "installs": 1300,
+      "installs_display": "1.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@huggingface-datasets": {
+      "installs": 3100,
+      "installs_display": "3.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@huggingface-gradio": {
+      "installs": 2800,
+      "installs_display": "2.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@huggingface-papers": {
+      "installs": 2700,
+      "installs_display": "2.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@huggingface-trackio": {
+      "installs": 2300,
+      "installs_display": "2.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@train-sentence-transformers": {
+      "installs": 2000,
+      "installs_display": "2.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@transformers-js": {
+      "installs": 2500,
+      "installs_display": "2.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "huggingface/skills@trl-training": {
+      "installs": 1300,
+      "installs_display": "1.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/huggingface/skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@cantera": {
+      "installs": 679,
+      "installs_display": "679",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@citation-management": {
+      "installs": 2800,
+      "installs_display": "2.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@database-lookup": {
+      "installs": 2500,
+      "installs_display": "2.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@experimental-design": {
+      "installs": 1900,
+      "installs_display": "1.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@geopandas": {
+      "installs": 2400,
+      "installs_display": "2.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@lab-hardware-cad": {
+      "installs": 1300,
+      "installs_display": "1.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@literature-review": {
+      "installs": 3000,
+      "installs_display": "3.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@market-research-reports": {
+      "installs": 2400,
+      "installs_display": "2.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@matplotlib": {
+      "installs": 2700,
+      "installs_display": "2.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@peer-review": {
+      "installs": 2800,
+      "installs_display": "2.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@polars": {
+      "installs": 2500,
+      "installs_display": "2.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@pybamm": {
+      "installs": 677,
+      "installs_display": "677",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@pycalphad": {
+      "installs": 677,
+      "installs_display": "677",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@research-grants": {
+      "installs": 2500,
+      "installs_display": "2.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@scientific-slides": {
+      "installs": 2700,
+      "installs_display": "2.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@scientific-visualization": {
+      "installs": 3000,
+      "installs_display": "3.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@scientific-writing": {
+      "installs": 3100,
+      "installs_display": "3.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@scikit-learn": {
+      "installs": 2700,
+      "installs_display": "2.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@simpy": {
+      "installs": 2400,
+      "installs_display": "2.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@statistical-analysis": {
+      "installs": 2900,
+      "installs_display": "2.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@sympy": {
+      "installs": 2500,
+      "installs_display": "2.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "k-dense-ai/scientific-agent-skills@usfiscaldata": {
+      "installs": 2300,
+      "installs_display": "2.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/K-Dense-AI/scientific-agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@code-review": {
+      "installs": 1000000,
+      "installs_display": "1.0M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@codebase-design": {
+      "installs": 1100000,
+      "installs_display": "1.1M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@diagnosing-bugs": {
+      "installs": 1100000,
+      "installs_display": "1.1M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@domain-modeling": {
+      "installs": 1100000,
+      "installs_display": "1.1M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@grill-me": {
+      "installs": 1700000,
+      "installs_display": "1.7M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@grill-with-docs": {
+      "installs": 1500000,
+      "installs_display": "1.5M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@handoff": {
+      "installs": 1300000,
+      "installs_display": "1.3M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@improve-codebase-architecture": {
+      "installs": 1400000,
+      "installs_display": "1.4M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@prototype": {
+      "installs": 1200000,
+      "installs_display": "1.2M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@research": {
+      "installs": 924500,
+      "installs_display": "924.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@tdd": {
+      "installs": 1400000,
+      "installs_display": "1.4M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@teach": {
+      "installs": 1100000,
+      "installs_display": "1.1M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@to-spec": {
+      "installs": 935700,
+      "installs_display": "935.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "mattpocock/skills@to-tickets": {
+      "installs": 929900,
+      "installs_display": "929.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/mattpocock/skills",
+      "observed_on": "2026-12-18"
+    },
+    "microsoft/azure-skills@azure-ai": {
+      "installs": 916200,
+      "installs_display": "916.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/microsoft/azure-skills",
+      "observed_on": "2026-12-18"
+    },
+    "microsoft/azure-skills@azure-compliance": {
+      "installs": 914200,
+      "installs_display": "914.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/microsoft/azure-skills",
+      "observed_on": "2026-12-18"
+    },
+    "microsoft/azure-skills@azure-diagnostics": {
+      "installs": 917700,
+      "installs_display": "917.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/microsoft/azure-skills",
+      "observed_on": "2026-12-18"
+    },
+    "microsoft/azure-skills@azure-prepare": {
+      "installs": 916800,
+      "installs_display": "916.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/microsoft/azure-skills",
+      "observed_on": "2026-12-18"
+    },
+    "microsoft/azure-skills@azure-storage": {
+      "installs": 914600,
+      "installs_display": "914.6K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/microsoft/azure-skills",
+      "observed_on": "2026-12-18"
+    },
+    "microsoft/azure-skills@azure-validate": {
+      "installs": 915500,
+      "installs_display": "915.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/microsoft/azure-skills",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@brainstorming": {
+      "installs": 471800,
+      "installs_display": "471.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@receiving-code-review": {
+      "installs": 274000,
+      "installs_display": "274.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@requesting-code-review": {
+      "installs": 317200,
+      "installs_display": "317.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@systematic-debugging": {
+      "installs": 381700,
+      "installs_display": "381.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@test-driven-development": {
+      "installs": 318700,
+      "installs_display": "318.7K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@using-git-worktrees": {
+      "installs": 268100,
+      "installs_display": "268.1K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@verification-before-completion": {
+      "installs": 320900,
+      "installs_display": "320.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@writing-plans": {
+      "installs": 342400,
+      "installs_display": "342.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "obra/superpowers@writing-skills": {
+      "installs": 268400,
+      "installs_display": "268.4K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/obra/superpowers",
+      "observed_on": "2026-12-18"
+    },
+    "remotion-dev/skills@remotion-best-practices": {
+      "installs": 1100000,
+      "installs_display": "1.1M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/remotion-dev/skills",
+      "observed_on": "2026-12-18"
+    },
+    "supabase/agent-skills@supabase": {
+      "installs": 392800,
+      "installs_display": "392.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/supabase/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "supabase/agent-skills@supabase-postgres-best-practices": {
+      "installs": 522900,
+      "installs_display": "522.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/supabase/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@audit-context-building": {
+      "installs": 9600,
+      "installs_display": "9.6K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@differential-review": {
+      "installs": 13800,
+      "installs_display": "13.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@modern-cpp": {
+      "installs": 3000,
+      "installs_display": "3.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@modern-python": {
+      "installs": 11500,
+      "installs_display": "11.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@open-sourcing": {
+      "installs": 3000,
+      "installs_display": "3.0K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@property-based-testing": {
+      "installs": 10200,
+      "installs_display": "10.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@supply-chain-risk-auditor": {
+      "installs": 11800,
+      "installs_display": "11.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "trailofbits/skills@writing-lean-proofs": {
+      "installs": 2800,
+      "installs_display": "2.8K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/trailofbits/skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-browser@agent-browser": {
+      "installs": 2100000,
+      "installs_display": "2.1M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/agent-browser",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-skills@deploy-to-vercel": {
+      "installs": 232300,
+      "installs_display": "232.3K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-skills@vercel-composition-patterns": {
+      "installs": 514500,
+      "installs_display": "514.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-skills@vercel-optimize": {
+      "installs": 165200,
+      "installs_display": "165.2K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-skills@vercel-react-best-practices": {
+      "installs": 1000000,
+      "installs_display": "1.0M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-skills@web-design-guidelines": {
+      "installs": 997500,
+      "installs_display": "997.5K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/agent-skills@writing-guidelines": {
+      "installs": 162900,
+      "installs_display": "162.9K",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/agent-skills",
+      "observed_on": "2026-12-18"
+    },
+    "vercel-labs/skills@find-skills": {
+      "installs": 4900000,
+      "installs_display": "4.9M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/vercel-labs/skills",
+      "observed_on": "2026-12-18"
+    },
+    "designed-by-ai/skills@design-mobile-apps": {
+      "installs": 2100000,
+      "installs_display": "2.1M",
+      "precision": "display-rounded",
+      "provider": "skills.sh",
+      "source": "https://skills.sh/",
+      "observed_on": "2026-12-18"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/MertGedik35/awesome-agent-skills/main/catalog.schema.json",
+  "title": "Awesome Agent Skills catalog",
+  "type": "object",
+  "required": ["schema_version", "description", "categories", "skills", "sources"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "description": {"type": "string", "minLength": 1},
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+          "label": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "category", "source", "publisher_type", "license", "compatibility"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9_.-]+/[a-z0-9_.-]+@[a-z0-9-]+$"},
+          "name": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64},
+          "description": {"type": "string", "minLength": 1, "maxLength": 300},
+          "category": {"type": "string"},
+          "publisher_type": {"enum": ["first-party", "community"]},
+          "license": {"type": ["string", "null"]},
+          "compatibility": {"type": ["string", "null"]},
+          "source": {
+            "type": "object",
+            "required": ["repository", "repository_url", "skill_path", "skill_url", "ref", "verified_blob_sha", "verified_on"],
+            "properties": {
+              "repository": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"},
+              "repository_url": {"type": "string", "format": "uri"},
+              "skill_path": {"type": "string", "minLength": 1},
+              "skill_url": {"type": "string", "format": "uri"},
+              "ref": {"type": "string", "minLength": 1},
+              "verified_blob_sha": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+              "verified_on": {"type": "string", "format": "date"}
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["repository", "repository_license", "license_url"],
+        "properties": {
+          "repository": {"type": "string"},
+          "repository_license": {"type": ["string", "null"]},
+          "license_url": {"type": ["string", "null"], "format": "uri"}
+        }
+      }
+    }
+  }
+}

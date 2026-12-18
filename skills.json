@@ -1,0 +1,2593 @@
+{
+  "schema_version": "1.0.0",
+  "description": "A platform-neutral index of independently maintained Agent Skills. The source repositories remain authoritative.",
+  "categories": [
+    {
+      "id": "agents",
+      "label": "Agent skills & tooling"
+    },
+    {
+      "id": "ai",
+      "label": "AI & machine learning"
+    },
+    {
+      "id": "automation",
+      "label": "Browser & automation"
+    },
+    {
+      "id": "business",
+      "label": "Business & finance"
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & DevOps"
+    },
+    {
+      "id": "data",
+      "label": "Data & analytics"
+    },
+    {
+      "id": "design",
+      "label": "Design & user experience"
+    },
+    {
+      "id": "documents",
+      "label": "Documents & presentations"
+    },
+    {
+      "id": "education",
+      "label": "Education & mathematics"
+    },
+    {
+      "id": "engineering",
+      "label": "Science & engineering"
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing & growth"
+    },
+    {
+      "id": "media",
+      "label": "Media & creative work"
+    },
+    {
+      "id": "planning",
+      "label": "Planning & product development"
+    },
+    {
+      "id": "productivity",
+      "label": "Productivity & communication"
+    },
+    {
+      "id": "research",
+      "label": "Research & knowledge"
+    },
+    {
+      "id": "security",
+      "label": "Security & privacy"
+    },
+    {
+      "id": "software",
+      "label": "Software development"
+    },
+    {
+      "id": "testing",
+      "label": "Testing & quality"
+    },
+    {
+      "id": "writing",
+      "label": "Writing & documentation"
+    }
+  ],
+  "skills": [
+    {
+      "id": "anthropics/skills@algorithmic-art",
+      "name": "algorithmic-art",
+      "description": "Build generative artwork with adjustable visual parameters.",
+      "category": "media",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/algorithmic-art",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "634f6fa42e4e697fa6afd293acd7fb8246574876",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@brand-guidelines",
+      "name": "brand-guidelines",
+      "description": "Apply Anthropic's brand colors and typography to branded assets.",
+      "category": "design",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/brand-guidelines",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@canvas-design",
+      "name": "canvas-design",
+      "description": "Create visual compositions and printable design assets.",
+      "category": "design",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/canvas-design",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@claude-api",
+      "name": "claude-api",
+      "description": "Integrate and use the Claude API.",
+      "category": "ai",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/claude-api",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "7b446b48691ed450680cb45b3f48a53e40f037b4",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@doc-coauthoring",
+      "name": "doc-coauthoring",
+      "description": "Structure collaborative authoring of technical and planning documents.",
+      "category": "writing",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/doc-coauthoring",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a5a69839ef4a161131d80b6daef10037a9686f4a",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@docx",
+      "name": "docx",
+      "description": "Create, analyze and edit Word documents.",
+      "category": "documents",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/docx",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a95379e1bb058bbca8c51edbd30de4d31ae4785b",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@frontend-design",
+      "name": "frontend-design",
+      "description": "Design distinctive, context-specific interfaces rather than generic layouts.",
+      "category": "design",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/frontend-design",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@internal-comms",
+      "name": "internal-comms",
+      "description": "Draft internal updates and reports.",
+      "category": "business",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/internal-comms",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "56ea935b74f371bfeb4c7d3c19d5139df866e73b",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@mcp-builder",
+      "name": "mcp-builder",
+      "description": "Develop MCP servers that expose tools to agents.",
+      "category": "agents",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/mcp-builder",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@pdf",
+      "name": "pdf",
+      "description": "Read, create, combine and manipulate PDF files.",
+      "category": "documents",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/pdf",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@pptx",
+      "name": "pptx",
+      "description": "Create and modify PowerPoint presentations.",
+      "category": "documents",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/pptx",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6857031b6d9942039b9fe1871887910e8f5c5ff5",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@skill-creator",
+      "name": "skill-creator",
+      "description": "Develop and evaluate reusable agent skills.",
+      "category": "agents",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/skill-creator",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "65b3a402dbd09b8e83f9d637c6b553875189085c",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@slack-gif-creator",
+      "name": "slack-gif-creator",
+      "description": "Create optimized animated GIFs for Slack.",
+      "category": "media",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/slack-gif-creator",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "16660d8ceb77af47986bba1c9176c2ff3f287a91",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@theme-factory",
+      "name": "theme-factory",
+      "description": "Apply coordinated themes to documents and interfaces.",
+      "category": "design",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/theme-factory",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "90dfceaf2ecdc191a4dcfb0069768a9560638998",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@web-artifacts-builder",
+      "name": "web-artifacts-builder",
+      "description": "Build multi-component web artifacts.",
+      "category": "software",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/web-artifacts-builder",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "8b39b19f259b4216ecb07574741dd8eaa9863a07",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@webapp-testing",
+      "name": "webapp-testing",
+      "description": "Test local web applications using browser automation.",
+      "category": "testing",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/webapp-testing",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "anthropics/skills@xlsx",
+      "name": "xlsx",
+      "description": "Create, edit and analyze spreadsheets with formulas.",
+      "category": "data",
+      "source": {
+        "repository": "anthropics/skills",
+        "repository_url": "https://github.com/anthropics/skills",
+        "skill_path": "skills/xlsx",
+        "skill_url": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "419ecd344b776826107eef93a9727af3772cb755",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Complete terms in LICENSE.txt",
+      "compatibility": null
+    },
+    {
+      "id": "cloudflare/skills@cloudflare",
+      "name": "cloudflare",
+      "description": "Select and use Cloudflare development platform capabilities.",
+      "category": "cloud",
+      "source": {
+        "repository": "cloudflare/skills",
+        "repository_url": "https://github.com/cloudflare/skills",
+        "skill_path": "skills/cloudflare",
+        "skill_url": "https://github.com/cloudflare/skills/blob/main/skills/cloudflare/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "36e1fcef09dfd77bd084865e91c2b728f26b97fb",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "cloudflare/skills@workers-best-practices",
+      "name": "workers-best-practices",
+      "description": "Build and review Cloudflare Workers applications.",
+      "category": "cloud",
+      "source": {
+        "repository": "cloudflare/skills",
+        "repository_url": "https://github.com/cloudflare/skills",
+        "skill_path": "skills/workers-best-practices",
+        "skill_url": "https://github.com/cloudflare/skills/blob/main/skills/workers-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "8d9947d971b22f29c8b90b0758952e7a37672efa",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@ab-testing",
+      "name": "ab-testing",
+      "description": "Plan experiments and interpret conversion tests.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/ab-testing",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ab-testing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "ca1746a81763ad6dfa73569f9eb6cee2f3ebb5f8",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@ai-seo",
+      "name": "ai-seo",
+      "description": "Assess discoverability in AI-driven search.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/ai-seo",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "34e685b81bf751eae90704d706fc79986a1402ef",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@analytics",
+      "name": "analytics",
+      "description": "Review measurement plans and marketing analytics.",
+      "category": "data",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/analytics",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e569468a606408e3c714fda86d0d4c074be5c906",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@churn-prevention",
+      "name": "churn-prevention",
+      "description": "Analyze retention and cancellation workflows.",
+      "category": "business",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/churn-prevention",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a59a8ae28f220a16fc53b4daf0c17b6df560bc76",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@community-marketing",
+      "name": "community-marketing",
+      "description": "Plan and evaluate community development.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/community-marketing",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/community-marketing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "336b9fb9af2d27e54c82f06ab47299c626cc9f1c",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@competitor-profiling",
+      "name": "competitor-profiling",
+      "description": "Research and organize competitor information.",
+      "category": "business",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/competitor-profiling",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitor-profiling/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c3bd80ad7cb4773820ffcec48009fe1c6607329c",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@content-strategy",
+      "name": "content-strategy",
+      "description": "Develop content priorities and editorial plans.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/content-strategy",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "f873648acbc2a1fafabb2ed73bdbffe0d9ab21c7",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@copywriting",
+      "name": "copywriting",
+      "description": "Develop copy for product and marketing pages.",
+      "category": "writing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/copywriting",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6a502950696c69d6d264d889c9f78bad044963f6",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@customer-research",
+      "name": "customer-research",
+      "description": "Structure customer research and evidence gathering.",
+      "category": "business",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/customer-research",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6fb68214bda721ddeff6a63266ce6d0ceaddefc9",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@marketing-plan",
+      "name": "marketing-plan",
+      "description": "Develop an organized marketing plan.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/marketing-plan",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-plan/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "0b94a1d7ad3471f54495f14208c7cb667f437afd",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@marketing-psychology",
+      "name": "marketing-psychology",
+      "description": "Apply behavioral concepts to marketing decisions.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/marketing-psychology",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-psychology/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2eef4a749a132bcfea440e2d7693c435abf08ab9",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@pricing",
+      "name": "pricing",
+      "description": "Analyze pricing and packaging choices.",
+      "category": "business",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/pricing",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "4d3e8cf4919fc174c3347b26234e3a25036d2580",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@product-marketing",
+      "name": "product-marketing",
+      "description": "Develop product positioning and launch narratives.",
+      "category": "business",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/product-marketing",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e6321381b7c75aaecad12d445117b977b2878487",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@programmatic-seo",
+      "name": "programmatic-seo",
+      "description": "Plan scalable search-oriented page publishing.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/programmatic-seo",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/programmatic-seo/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "09a87f78a6f86e30a4333a7f7623425588b13961",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "coreyhaines31/marketingskills@seo-audit",
+      "name": "seo-audit",
+      "description": "Audit search visibility and technical SEO issues.",
+      "category": "marketing",
+      "source": {
+        "repository": "coreyhaines31/marketingskills",
+        "repository_url": "https://github.com/coreyhaines31/marketingskills",
+        "skill_path": "skills/seo-audit",
+        "skill_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/seo-audit/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "9089bd523db050ae8355129360ee80abcea914dd",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "designed-by-ai/skills@design-mobile-apps",
+      "name": "design-mobile-apps",
+      "description": "Design and manage mobile app screens with Sleek.",
+      "category": "design",
+      "source": {
+        "repository": "designed-by-ai/skills",
+        "repository_url": "https://github.com/designed-by-ai/skills",
+        "skill_path": "skills/design-mobile-apps",
+        "skill_url": "https://github.com/designed-by-ai/skills/blob/main/skills/design-mobile-apps/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "116bf08d1a7735d8e34bbadb93adc57f82ce1b99",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "expo/skills@expo-router",
+      "name": "expo-router",
+      "description": "Build file-based navigation with Expo Router.",
+      "category": "software",
+      "source": {
+        "repository": "expo/skills",
+        "repository_url": "https://github.com/expo/skills",
+        "skill_path": "plugins/expo/skills/expo-router",
+        "skill_url": "https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-router/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "37e6df8e7d046b2cd0ef0c29addf1ffe3e762704",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@agents-md",
+      "name": "agents-md",
+      "description": "Maintain concise repository instructions for AI coding agents.",
+      "category": "agents",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/agents-md",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/agents-md/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "bd92e4a9df47f63bd943bc3d5011da0b3d6e04ff",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@blog-writing-guide",
+      "name": "blog-writing-guide",
+      "description": "Draft technical blog posts following Sentry's editorial approach.",
+      "category": "writing",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/blog-writing-guide",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/blog-writing-guide/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6c6d3624f2e4c6a2583f0a747faa0251c45764a4",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@code-review",
+      "name": "code-review",
+      "description": "Review changes using Sentry engineering practices.",
+      "category": "software",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/code-review",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/code-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "621007b4da6639b9574e3e0a18054df73a5de807",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@code-simplifier",
+      "name": "code-simplifier",
+      "description": "Simplify code while preserving its existing behavior.",
+      "category": "software",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/code-simplifier",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/code-simplifier/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a8c66eb86aa4902814a28192055acef2322257f9",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@doc-coauthoring",
+      "name": "doc-coauthoring",
+      "description": "Assist with structured document co-authoring.",
+      "category": "writing",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/doc-coauthoring",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/doc-coauthoring/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "af42063d76699a7a77bba08ee874ad8a074df9ed",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@find-bugs",
+      "name": "find-bugs",
+      "description": "Find likely defects and quality problems in a branch.",
+      "category": "testing",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/find-bugs",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/find-bugs/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "490a181b1a47537cd19eacbdd8f2c46740a268db",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@presentation-creator",
+      "name": "presentation-creator",
+      "description": "Develop presentations using Sentry's recommended workflow.",
+      "category": "documents",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/presentation-creator",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/presentation-creator/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d1c97d718867fa012850d42d198b0b24edd3d4c0",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "getsentry/skills@security-review",
+      "name": "security-review",
+      "description": "Review application changes for security issues.",
+      "category": "security",
+      "source": {
+        "repository": "getsentry/skills",
+        "repository_url": "https://github.com/getsentry/skills",
+        "skill_path": "skills/security-review",
+        "skill_url": "https://github.com/getsentry/skills/blob/main/skills/security-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "63d362f046e78729cd3ac563d20238b2da2e7392",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "LICENSE",
+      "compatibility": null
+    },
+    {
+      "id": "googleworkspace/cli@gws-calendar",
+      "name": "gws-calendar",
+      "description": "Work with calendar events using the Workspace CLI.",
+      "category": "productivity",
+      "source": {
+        "repository": "googleworkspace/cli",
+        "repository_url": "https://github.com/googleworkspace/cli",
+        "skill_path": "skills/gws-calendar",
+        "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "08e134ce7c2167ec0284f6f09bca5ee8d66eb7bd",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "googleworkspace/cli@gws-docs",
+      "name": "gws-docs",
+      "description": "Work with Google Docs through the Workspace CLI.",
+      "category": "documents",
+      "source": {
+        "repository": "googleworkspace/cli",
+        "repository_url": "https://github.com/googleworkspace/cli",
+        "skill_path": "skills/gws-docs",
+        "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-docs/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "f51b195031ea0b0d1b26cb548b1c5c1cdb82166f",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "googleworkspace/cli@gws-drive",
+      "name": "gws-drive",
+      "description": "Work with Drive files and organization via the Google Workspace CLI.",
+      "category": "productivity",
+      "source": {
+        "repository": "googleworkspace/cli",
+        "repository_url": "https://github.com/googleworkspace/cli",
+        "skill_path": "skills/gws-drive",
+        "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-drive/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d4debbdb084c25e4b24b414fc817bdd0a8ba36ff",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "googleworkspace/cli@gws-forms",
+      "name": "gws-forms",
+      "description": "Manage forms through the Google Workspace CLI.",
+      "category": "productivity",
+      "source": {
+        "repository": "googleworkspace/cli",
+        "repository_url": "https://github.com/googleworkspace/cli",
+        "skill_path": "skills/gws-forms",
+        "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-forms/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3a11a94e9e720a5d64cbe417413c2609f9fcdc94",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "googleworkspace/cli@gws-gmail",
+      "name": "gws-gmail",
+      "description": "Carry out authorized Gmail operations through the CLI.",
+      "category": "productivity",
+      "source": {
+        "repository": "googleworkspace/cli",
+        "repository_url": "https://github.com/googleworkspace/cli",
+        "skill_path": "skills/gws-gmail",
+        "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3423770e6e31c13e1f1ec2ecfa81dc911e9428ae",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "googleworkspace/cli@gws-sheets",
+      "name": "gws-sheets",
+      "description": "Access and update spreadsheet data via the Workspace CLI.",
+      "category": "data",
+      "source": {
+        "repository": "googleworkspace/cli",
+        "repository_url": "https://github.com/googleworkspace/cli",
+        "skill_path": "skills/gws-sheets",
+        "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-sheets/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d713253dbd00de9a8bcaa8859f936f21eb156c41",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "googleworkspace/cli@gws-slides",
+      "name": "gws-slides",
+      "description": "Work with Google Slides presentations.",
+      "category": "documents",
+      "source": {
+        "repository": "googleworkspace/cli",
+        "repository_url": "https://github.com/googleworkspace/cli",
+        "skill_path": "skills/gws-slides",
+        "skill_url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-slides/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "afa06f97aead328589cc0a03d9f7f44746636f08",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "heygen-com/hyperframes@figma",
+      "name": "figma",
+      "description": "Build motion content using Figma design assets.",
+      "category": "design",
+      "source": {
+        "repository": "heygen-com/hyperframes",
+        "repository_url": "https://github.com/heygen-com/hyperframes",
+        "skill_path": "skills/figma",
+        "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "b56f8c5e5ecbe2b799c7ca21e94afcfb4d817c09",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "heygen-com/hyperframes@hyperframes",
+      "name": "hyperframes",
+      "description": "Compose HTML-based video scenes and motion content.",
+      "category": "media",
+      "source": {
+        "repository": "heygen-com/hyperframes",
+        "repository_url": "https://github.com/heygen-com/hyperframes",
+        "skill_path": "skills/hyperframes",
+        "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "8dc941f9715b0c9509e4964462d9a9a3c289c202",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "heygen-com/hyperframes@hyperframes-cli",
+      "name": "hyperframes-cli",
+      "description": "Build and render videos using the Hyperframes CLI.",
+      "category": "media",
+      "source": {
+        "repository": "heygen-com/hyperframes",
+        "repository_url": "https://github.com/heygen-com/hyperframes",
+        "skill_path": "skills/hyperframes-cli",
+        "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c832739ad20b714e498478097851e8130ebdf897",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "heygen-com/hyperframes@slideshow",
+      "name": "slideshow",
+      "description": "Build animated presentations with presenter tooling.",
+      "category": "documents",
+      "source": {
+        "repository": "heygen-com/hyperframes",
+        "repository_url": "https://github.com/heygen-com/hyperframes",
+        "skill_path": "skills/slideshow",
+        "skill_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "506d7cea85380595578060c4bfa957dd1ba34b69",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "huggingface/skills@hf-cli",
+      "name": "hf-cli",
+      "description": "Use Hugging Face Hub workflows through its CLI.",
+      "category": "ai",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/hf-cli",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "7082a7dff3cc389078970bb8df77a8e91799b9d0",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": "Requires a terminal where the `hf` CLI can be installed and run."
+    },
+    {
+      "id": "huggingface/skills@hf-mem",
+      "name": "hf-mem",
+      "description": "Estimate model and inference GPU memory requirements.",
+      "category": "ai",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/hf-mem",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/hf-mem/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d4dac3fd6a8901282affb33f2bf1892c71e24105",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "mit",
+      "compatibility": null
+    },
+    {
+      "id": "huggingface/skills@huggingface-datasets",
+      "name": "huggingface-datasets",
+      "description": "Inspect and retrieve dataset metadata and rows.",
+      "category": "data",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/huggingface-datasets",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-datasets/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "abafddcbe62bd6e549c095ee9ce23b921081fe22",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "huggingface/skills@huggingface-gradio",
+      "name": "huggingface-gradio",
+      "description": "Build Python applications with Gradio.",
+      "category": "software",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/huggingface-gradio",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "638a69b1126dc7206974fc77899e5f83f5d3752b",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "huggingface/skills@huggingface-papers",
+      "name": "huggingface-papers",
+      "description": "Find and inspect paper metadata and associated artifacts.",
+      "category": "research",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/huggingface-papers",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-papers/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e65fc90acabc30208883238ec89a27c4cdc1b57e",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "huggingface/skills@huggingface-trackio",
+      "name": "huggingface-trackio",
+      "description": "Track and visualize training experiments.",
+      "category": "ai",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/huggingface-trackio",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-trackio/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "df231aa06d661bf031aaad00dfa286ca83df4940",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "huggingface/skills@train-sentence-transformers",
+      "name": "train-sentence-transformers",
+      "description": "Train embedding, retrieval and ranking models.",
+      "category": "ai",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/train-sentence-transformers",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/train-sentence-transformers/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e7d1b49f0907be1d41aeed7b0b00dbb2df622643",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "huggingface/skills@transformers-js",
+      "name": "transformers-js",
+      "description": "Use Transformers.js for JavaScript machine learning.",
+      "category": "ai",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/transformers-js",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/transformers-js/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "bc62aa1a63bc31ea9aea9456fed65b334e5010bd",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": "Requires Node.js 18+ (or compatible Bun/Deno runtime) or modern browser with ES modules support. WebGPU requires runtime and hardware support; WASM is the broad fallback. Internet access is needed for downloading models from Hugging Face Hub (optional if using local models)."
+    },
+    {
+      "id": "huggingface/skills@trl-training",
+      "name": "trl-training",
+      "description": "Fine-tune language models with TRL workflows.",
+      "category": "ai",
+      "source": {
+        "repository": "huggingface/skills",
+        "repository_url": "https://github.com/huggingface/skills",
+        "skill_path": "skills/trl-training",
+        "skill_url": "https://github.com/huggingface/skills/blob/main/skills/trl-training/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "9046f03f975bcc061234266e70cb56ab43892526",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@cantera",
+      "name": "cantera",
+      "description": "Simulate thermochemical and reaction systems.",
+      "category": "engineering",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/cantera",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/cantera/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "8c004860ef2cdf04ed4e43d654a134a1ec57b68a",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires Python 3.12-3.14, Cantera 3.2.0, and NumPy. Installation needs network access; simulations run locally without credentials. Custom mechanisms must be available as Cantera YAML files."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@citation-management",
+      "name": "citation-management",
+      "description": "Manage research citations and bibliographic records.",
+      "category": "research",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/citation-management",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "b63b589d4d423969a63e032e62c2b74969147c1c",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT License",
+      "compatibility": "Requires Python 3.9+ with requests. Google Scholar search additionally needs scholarly. Needs network access to api.openalex.org, api.crossref.org, eutils.ncbi.nlm.nih.gov, pmc.ncbi.nlm.nih.gov, doi.org, export.arxiv.org, and api.datacite.org."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@database-lookup",
+      "name": "database-lookup",
+      "description": "Identify scientific data services and retrieval methods.",
+      "category": "research",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/database-lookup",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/database-lookup/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "f5f3d4921ed5a0a205f07e643fbaf48fc39521f6",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@experimental-design",
+      "name": "experimental-design",
+      "description": "Plan controlled scientific experiments.",
+      "category": "research",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/experimental-design",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/experimental-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "ee14f9ed795c791ac80e3ea946858d97d09c3e50",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT license",
+      "compatibility": "Requires Python >=3.12 with numpy, pandas, and pydoe 1.5.0 (DOE matrices). Network access is needed only to install packages; no credentials are required."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@geopandas",
+      "name": "geopandas",
+      "description": "Analyze geospatial vector data and geographic features.",
+      "category": "engineering",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/geopandas",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geopandas/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c8f1aa3a3912306b8df89805c6d63c697f27f827",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires Python 3.12+ and uv for the tested stack. Bundled CLIs are local-only; runtime analysis requires the pinned GeoPandas stack below."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@lab-hardware-cad",
+      "name": "lab-hardware-cad",
+      "description": "Design laboratory hardware through programmatic CAD.",
+      "category": "engineering",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/lab-hardware-cad",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/lab-hardware-cad/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "1d925b978826579707c226ba3fff1e337f913443",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Python 3.11-3.14 with build123d 0.13.0 and matplotlib for snapshots. Geometry commands require build123d; the standards lookup and the interface check run on the standard library alone. Network needed for installation and current vendor drawings; local geometry checks run offline."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@literature-review",
+      "name": "literature-review",
+      "description": "Conduct structured literature reviews across relevant sources.",
+      "category": "research",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/literature-review",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "5178dce6419cee412155e7b9dd523d5b2ef703f5",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT license",
+      "compatibility": "Python 3.10+ with requests; network for DOI checks and searches. Optional parallel-cli requires Parallel authentication. PDF export needs Pandoc and XeLaTeX; AI schematics need OPENROUTER_API_KEY."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@market-research-reports",
+      "name": "market-research-reports",
+      "description": "Prepare market analysis reports with documented evidence.",
+      "category": "business",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/market-research-reports",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/market-research-reports/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "b49b023b7a95b70d1c61e9cfa820d01ddb79ae83",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Python 3.11+ standard library for optional offline CLIs. The optional LaTeX template uses XeLaTeX or LuaLaTeX. Online research requires user-approved network access and source-specific terms; bundled scripts make no network, LLM, or image calls."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@matplotlib",
+      "name": "matplotlib",
+      "description": "Construct analysis and scientific charts.",
+      "category": "data",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/matplotlib",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matplotlib/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d85bd0d9aab3f9be3240a0530100481cbaa194d6",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "https://github.com/matplotlib/matplotlib/tree/main/LICENSE",
+      "compatibility": "Requires Python 3.11+ and Matplotlib 3.11.2. Bundled examples also use NumPy and SciPy; pandas examples need pandas, and Jupyter widgets need ipympl. Installation needs network access; local plotting needs no credentials."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@peer-review",
+      "name": "peer-review",
+      "description": "Review scientific manuscripts for methodological and reporting issues.",
+      "category": "research",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/peer-review",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d4f3c3e3b5c19fec2518d569ded7e37ac96a964b",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Python 3.11+ standard library. Bundled CLIs are deterministic and local-only; they accept bounded JSON, CSV, or Markdown and make no network, model, image, or external-service calls."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@polars",
+      "name": "polars",
+      "description": "Work efficiently with tabular datasets in Polars.",
+      "category": "data",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/polars",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/polars/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "b72f1b0e334d889023f5524b99379ebe0f9821f1",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "https://github.com/pola-rs/polars/blob/main/LICENSE",
+      "compatibility": "Requires Python 3.10+ for Polars 1.44.2. Install with uv pip install; optional extras enable Excel, database, cloud, pandas/NumPy, and GPU integrations."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@pybamm",
+      "name": "pybamm",
+      "description": "Model and analyze battery behavior.",
+      "category": "engineering",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/pybamm",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pybamm/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "65a59a45863c4b44235430ee147de14b34320313",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires Python 3.12 with PyBaMM 26.9.0.0 and pybammsolvers 0.10.0 (IDAKLU). NumPy and CasADi are supplied by PyBaMM. Network is needed for installation and optional upstream dataset retrieval; bundled simulations and CSV comparisons run locally without credentials."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@pycalphad",
+      "name": "pycalphad",
+      "description": "Calculate phase equilibria for materials systems.",
+      "category": "engineering",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/pycalphad",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pycalphad/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c10c2098f3386a2a4bef08e728a2b8b8b41f2667",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires Python 3.12+, pycalphad 0.11.2, and NumPy. Installation needs network access; calculations run locally without credentials. Real-material predictions require a suitable licensed thermodynamic database."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@research-grants",
+      "name": "research-grants",
+      "description": "Structure research grant documents and supporting evidence.",
+      "category": "research",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/research-grants",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-grants/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2c936ee59af1bf40481e073574e93636d857ba70",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT license",
+      "compatibility": "Requires network access to verify current opportunities and agency instructions, or supplied dated official documents for a bounded review. Optional figures via scientific-schematics require OPENROUTER_API_KEY and outbound API access."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@scientific-slides",
+      "name": "scientific-slides",
+      "description": "Create research presentations and check visual output.",
+      "category": "documents",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/scientific-slides",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-slides/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "54587177e2de11324f23f5985ff9d152fb998e03",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT license",
+      "compatibility": "Python 3.12+; requests for OpenRouter generation, Pillow for image PDFs, PyMuPDF for rendering, pypdf and python-pptx for validation and template editing. Generation needs network and OPENROUTER_API_KEY. Beamer needs TeX Live/MiKTeX; programmatic PPTX needs Node.js and PptxGenJS; rendering PPTX for review needs LibreOffice."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@scientific-visualization",
+      "name": "scientific-visualization",
+      "description": "Create scientific figures and informative plots.",
+      "category": "data",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/scientific-visualization",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-visualization/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "44ea38c24fb5015535254bfd9b5ae9a856195408",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires Python 3.11+ and uv for pinned examples. Bundled CLIs are network-free and load Matplotlib, Pillow, or pypdf only when needed. Plotly static export with Kaleido v1 requires a compatible Chrome/Chromium installation."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@scientific-writing",
+      "name": "scientific-writing",
+      "description": "Organize scientific manuscripts and evidence.",
+      "category": "writing",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/scientific-writing",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-writing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "446993fcd4716ae54ab74bc2a91e3bc5af5235c7",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires Python 3.11+ only for optional dependency-free local CLIs; core guidance is platform-neutral. Bundled tools are offline and require no API keys."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@scikit-learn",
+      "name": "scikit-learn",
+      "description": "Apply scikit-learn models and evaluation workflows.",
+      "category": "ai",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/scikit-learn",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "9e26cff8bd282c523b645719c817c1415e0ddb3f",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "BSD-3-Clause license",
+      "compatibility": "Requires Python 3.11+ and scikit-learn 1.9.1. NumPy, SciPy, and joblib are dependencies; bundled scripts also require pandas and matplotlib. Installation needs network access; bundled examples use local datasets without credentials."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@simpy",
+      "name": "simpy",
+      "description": "Model processes using discrete-event simulation.",
+      "category": "engineering",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/simpy",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/simpy/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "951601caa5bc475d2e3eadc3f2c11e2eaf59ed0c",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Upstream SimPy 4.1.2 supports Python 3.8+; bundled CLIs require Python 3.10+, uv, and SimPy 4.1.2. They use only SimPy and the standard library, operate on local bounded inputs, and make no network calls."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@statistical-analysis",
+      "name": "statistical-analysis",
+      "description": "Select statistical methods and interpret results.",
+      "category": "data",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/statistical-analysis",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "4ea7453a12e63f0dbc31d7a47ed41fe3ff4c4c1a",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT license",
+      "compatibility": "Requires Python 3.12+ and the documented isolated scientific Python environment; network access only for installation and documentation."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@sympy",
+      "name": "sympy",
+      "description": "Perform symbolic mathematics and validate calculations.",
+      "category": "education",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/sympy",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/sympy/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6eb0e837c3cf88c0b1a8107cfba3cbd18557d9e6",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "https://github.com/sympy/sympy/blob/master/LICENSE",
+      "compatibility": "Requires Python 3.9+ and SymPy 1.14.0. Optional NumPy/SciPy/Matplotlib, IPython/ipywidgets, or ANTLR 4.11 parser runtime for relevant examples. Compiled wrappers need a C/Fortran compiler and backend packages; emitting source needs no compiler. Network only for installation/docs."
+    },
+    {
+      "id": "k-dense-ai/scientific-agent-skills@usfiscaldata",
+      "name": "usfiscaldata",
+      "description": "Retrieve and analyze US Treasury fiscal datasets.",
+      "category": "business",
+      "source": {
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "skill_path": "skills/usfiscaldata",
+        "skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/usfiscaldata/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a92c6cd02dc7e4bba3a57cea0653fb9c828d70da",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires Python 3.10+ with requests and pandas for Python examples; R with httr and jsonlite for R examples. Requires network access; no credentials."
+    },
+    {
+      "id": "mattpocock/skills@code-review",
+      "name": "code-review",
+      "description": "Review changes against project standards and the originating specification.",
+      "category": "software",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/code-review",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@codebase-design",
+      "name": "codebase-design",
+      "description": "Design modules with clear interfaces and deeper implementations.",
+      "category": "software",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/codebase-design",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@diagnosing-bugs",
+      "name": "diagnosing-bugs",
+      "description": "Reproduce, narrow and instrument a difficult bug before fixing it.",
+      "category": "testing",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/diagnosing-bugs",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/diagnosing-bugs/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@domain-modeling",
+      "name": "domain-modeling",
+      "description": "Clarify domain vocabulary, concepts and edge cases.",
+      "category": "software",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/domain-modeling",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "310b16e0b7147a1f566921273829574c11e02b39",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@grill-me",
+      "name": "grill-me",
+      "description": "Resolve ambiguities in an idea through focused questions.",
+      "category": "planning",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/productivity/grill-me",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3947ff9c4ad980d14fc07fccbf659d47c114e81d",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@grill-with-docs",
+      "name": "grill-with-docs",
+      "description": "Resolve design decisions while maintaining project domain documentation.",
+      "category": "planning",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/grill-with-docs",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "62b9efb6f991d1b229adee7506962f13ced0c499",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@handoff",
+      "name": "handoff",
+      "description": "Summarize a session so another agent can resume work.",
+      "category": "productivity",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/productivity/handoff",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@improve-codebase-architecture",
+      "name": "improve-codebase-architecture",
+      "description": "Find opportunities to simplify a codebase's architecture.",
+      "category": "software",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/improve-codebase-architecture",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a639f12dd5978f3323f81161df96e80c209dc0fd",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@prototype",
+      "name": "prototype",
+      "description": "Explore interaction and layout approaches with disposable prototypes.",
+      "category": "design",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/prototype",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@research",
+      "name": "research",
+      "description": "Investigate a question using primary sources and save findings.",
+      "category": "research",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/research",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/research/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@tdd",
+      "name": "tdd",
+      "description": "Use incremental vertical slices and regression tests to implement behavior.",
+      "category": "testing",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/tdd",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@teach",
+      "name": "teach",
+      "description": "Teach concepts across stateful learning sessions.",
+      "category": "education",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/productivity/teach",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "f99a4833485b8d9137aa0c85123e65b4aa1c583a",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@to-spec",
+      "name": "to-spec",
+      "description": "Turn an existing discussion into an implementation specification.",
+      "category": "planning",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/to-spec",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/to-spec/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "mattpocock/skills@to-tickets",
+      "name": "to-tickets",
+      "description": "Break specifications into independently actionable tickets.",
+      "category": "planning",
+      "source": {
+        "repository": "mattpocock/skills",
+        "repository_url": "https://github.com/mattpocock/skills",
+        "skill_path": "skills/engineering/to-tickets",
+        "skill_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "microsoft/azure-skills@azure-ai",
+      "name": "azure-ai",
+      "description": "Guide Azure AI service workflows.",
+      "category": "ai",
+      "source": {
+        "repository": "microsoft/azure-skills",
+        "repository_url": "https://github.com/microsoft/azure-skills",
+        "skill_path": ".github/plugins/azure-skills/skills/azure-ai",
+        "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-ai/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "9cc2c3349832276022b392b29df378df5510a647",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "microsoft/azure-skills@azure-compliance",
+      "name": "azure-compliance",
+      "description": "Evaluate Azure compliance and configuration guidance.",
+      "category": "security",
+      "source": {
+        "repository": "microsoft/azure-skills",
+        "repository_url": "https://github.com/microsoft/azure-skills",
+        "skill_path": ".github/plugins/azure-skills/skills/azure-compliance",
+        "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-compliance/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "5f133e417691b7b4bf91ae44cc046c4d667821f2",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "microsoft/azure-skills@azure-diagnostics",
+      "name": "azure-diagnostics",
+      "description": "Investigate Azure service and deployment failures.",
+      "category": "cloud",
+      "source": {
+        "repository": "microsoft/azure-skills",
+        "repository_url": "https://github.com/microsoft/azure-skills",
+        "skill_path": ".github/plugins/azure-skills/skills/azure-diagnostics",
+        "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2065c17715b474d23663c8622741d05a313eac4c",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "microsoft/azure-skills@azure-prepare",
+      "name": "azure-prepare",
+      "description": "Prepare a project for an Azure deployment.",
+      "category": "cloud",
+      "source": {
+        "repository": "microsoft/azure-skills",
+        "repository_url": "https://github.com/microsoft/azure-skills",
+        "skill_path": ".github/plugins/azure-skills/skills/azure-prepare",
+        "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-prepare/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "b4d729b52c946fa85c87ad758cb103fa5bcc53e3",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "microsoft/azure-skills@azure-storage",
+      "name": "azure-storage",
+      "description": "Work with Azure storage services.",
+      "category": "cloud",
+      "source": {
+        "repository": "microsoft/azure-skills",
+        "repository_url": "https://github.com/microsoft/azure-skills",
+        "skill_path": ".github/plugins/azure-skills/skills/azure-storage",
+        "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-storage/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "41632d055b2effe33c75347636fc8bef55354cb9",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "microsoft/azure-skills@azure-validate",
+      "name": "azure-validate",
+      "description": "Validate Azure configuration and deployment readiness.",
+      "category": "cloud",
+      "source": {
+        "repository": "microsoft/azure-skills",
+        "repository_url": "https://github.com/microsoft/azure-skills",
+        "skill_path": ".github/plugins/azure-skills/skills/azure-validate",
+        "skill_url": "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-validate/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "7aca2090d92c3bc4b7618b8ac702af306bb6325b",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@brainstorming",
+      "name": "brainstorming",
+      "description": "Clarify intent and explore designs before implementation.",
+      "category": "planning",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/brainstorming",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "742286abdee17f63de7dde95b3e665ab0ebea124",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@receiving-code-review",
+      "name": "receiving-code-review",
+      "description": "Evaluate review feedback and address justified findings.",
+      "category": "software",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/receiving-code-review",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@requesting-code-review",
+      "name": "requesting-code-review",
+      "description": "Prepare work for a code review.",
+      "category": "software",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/requesting-code-review",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "be75605981baf26ef0b1d450129894c8fbb92c52",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Investigate failures through evidence instead of speculative fixes.",
+      "category": "testing",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/systematic-debugging",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@test-driven-development",
+      "name": "test-driven-development",
+      "description": "Develop behavior incrementally through failing and passing tests.",
+      "category": "testing",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/test-driven-development",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@using-git-worktrees",
+      "name": "using-git-worktrees",
+      "description": "Isolate concurrent changes with Git worktrees.",
+      "category": "software",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/using-git-worktrees",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6c582179f7859f267ff34de225828f69dd208430",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@verification-before-completion",
+      "name": "verification-before-completion",
+      "description": "Require fresh verification evidence before claiming completion.",
+      "category": "testing",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/verification-before-completion",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@writing-plans",
+      "name": "writing-plans",
+      "description": "Produce concrete implementation plans before changing code.",
+      "category": "planning",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/writing-plans",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "28c09bbf30026af83b23a6f51749f6cbbe65b7df",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "obra/superpowers@writing-skills",
+      "name": "writing-skills",
+      "description": "Create skills with a test-driven authoring workflow.",
+      "category": "agents",
+      "source": {
+        "repository": "obra/superpowers",
+        "repository_url": "https://github.com/obra/superpowers",
+        "skill_path": "skills/writing-skills",
+        "skill_url": "https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "community",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "remotion-dev/skills@remotion-best-practices",
+      "name": "remotion-best-practices",
+      "description": "Apply Remotion video composition and rendering practices.",
+      "category": "media",
+      "source": {
+        "repository": "remotion-dev/skills",
+        "repository_url": "https://github.com/remotion-dev/skills",
+        "skill_path": "skills/remotion-best-practices",
+        "skill_url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "a2cc76c821effcb1e2d92e595eb6ded191502b27",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "supabase/agent-skills@supabase",
+      "name": "supabase",
+      "description": "Build applications that use Supabase services.",
+      "category": "software",
+      "source": {
+        "repository": "supabase/agent-skills",
+        "repository_url": "https://github.com/supabase/agent-skills",
+        "skill_path": "skills/supabase",
+        "skill_url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "66093e0a0f8d9268094c1a4b38c04419b787ca89",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "supabase/agent-skills@supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "description": "Apply PostgreSQL schema and performance guidance.",
+      "category": "data",
+      "source": {
+        "repository": "supabase/agent-skills",
+        "repository_url": "https://github.com/supabase/agent-skills",
+        "skill_path": "skills/supabase-postgres-best-practices",
+        "skill_url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6400792389dfcc82c81953054e546bd72ebcd259",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@audit-context-building",
+      "name": "audit-context-building",
+      "description": "Build detailed codebase context before conducting an audit.",
+      "category": "security",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/audit-context-building/skills/audit-context-building",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/audit-context-building/skills/audit-context-building/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "5f25f70751c688685e22f40ddae125d9411d2b77",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@differential-review",
+      "name": "differential-review",
+      "description": "Review code changes with a security focus.",
+      "category": "security",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/differential-review/skills/differential-review",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/differential-review/skills/differential-review/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "536e9258092876017b098f1712a92e7d06bb1480",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@modern-cpp",
+      "name": "modern-cpp",
+      "description": "Apply modern C++ patterns and hardening practices.",
+      "category": "software",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/modern-cpp/skills/modern-cpp",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/modern-cpp/skills/modern-cpp/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "eeb43ab697f52acd07e01ba986a034deb7638983",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@modern-python",
+      "name": "modern-python",
+      "description": "Apply current Python tooling and engineering practices.",
+      "category": "software",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/modern-python/skills/modern-python",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/modern-python/skills/modern-python/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "cf5e416095b166547d383e96515377695827defd",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@open-sourcing",
+      "name": "open-sourcing",
+      "description": "Prepare a repository for a public release.",
+      "category": "software",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/open-sourcing/skills/open-sourcing",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/open-sourcing/skills/open-sourcing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "39a73ebe36f5521f6d9057a0be7a76279463dbba",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@property-based-testing",
+      "name": "property-based-testing",
+      "description": "Develop property-based tests suited to the target language.",
+      "category": "testing",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/property-based-testing/skills/property-based-testing",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "1cc39d8d8cba5955bf9c8d7c9a2aef348722a55e",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@supply-chain-risk-auditor",
+      "name": "supply-chain-risk-auditor",
+      "description": "Assess package dependencies for supply-chain risks.",
+      "category": "security",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "83affaaf2841182c5eb610338256f7f540b270aa",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "trailofbits/skills@writing-lean-proofs",
+      "name": "writing-lean-proofs",
+      "description": "Write formal Lean 4 proofs and supporting definitions.",
+      "category": "education",
+      "source": {
+        "repository": "trailofbits/skills",
+        "repository_url": "https://github.com/trailofbits/skills",
+        "skill_path": "plugins/writing-lean-proofs/skills/writing-lean-proofs",
+        "skill_url": "https://github.com/trailofbits/skills/blob/main/plugins/writing-lean-proofs/skills/writing-lean-proofs/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "b81ac8009576ae1c7c74c00563ce64f7e0383a71",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/agent-browser@agent-browser",
+      "name": "agent-browser",
+      "description": "Guide CLI-driven browsing and web automation.",
+      "category": "automation",
+      "source": {
+        "repository": "vercel-labs/agent-browser",
+        "repository_url": "https://github.com/vercel-labs/agent-browser",
+        "skill_path": "skills/agent-browser",
+        "skill_url": "https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/agent-skills@deploy-to-vercel",
+      "name": "deploy-to-vercel",
+      "description": "Deploy a project using Vercel tooling.",
+      "category": "cloud",
+      "source": {
+        "repository": "vercel-labs/agent-skills",
+        "repository_url": "https://github.com/vercel-labs/agent-skills",
+        "skill_path": "skills/deploy-to-vercel",
+        "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/deploy-to-vercel/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "f3bb68ba31294f0edf81fdb326ddc2666a24e0e0",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/agent-skills@vercel-composition-patterns",
+      "name": "vercel-composition-patterns",
+      "description": "Design composable React component interfaces.",
+      "category": "software",
+      "source": {
+        "repository": "vercel-labs/agent-skills",
+        "repository_url": "https://github.com/vercel-labs/agent-skills",
+        "skill_path": "skills/composition-patterns",
+        "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/composition-patterns/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c254967f2c09fab17a8c2f123a4f1d55d95a4eae",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/agent-skills@vercel-optimize",
+      "name": "vercel-optimize",
+      "description": "Investigate deployment cost and performance using Vercel metrics.",
+      "category": "cloud",
+      "source": {
+        "repository": "vercel-labs/agent-skills",
+        "repository_url": "https://github.com/vercel-labs/agent-skills",
+        "skill_path": "skills/vercel-optimize",
+        "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/vercel-optimize/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "c8a6d6d7075b2cc3f7921da89de86e6926f78985",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/agent-skills@vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "description": "Review React performance, rendering and data-loading patterns.",
+      "category": "software",
+      "source": {
+        "repository": "vercel-labs/agent-skills",
+        "repository_url": "https://github.com/vercel-labs/agent-skills",
+        "skill_path": "skills/react-best-practices",
+        "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "f5a51b96071cb285913badc2376c2aa56d9124a7",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/agent-skills@web-design-guidelines",
+      "name": "web-design-guidelines",
+      "description": "Review web interfaces for accessibility, UX and performance.",
+      "category": "design",
+      "source": {
+        "repository": "vercel-labs/agent-skills",
+        "repository_url": "https://github.com/vercel-labs/agent-skills",
+        "skill_path": "skills/web-design-guidelines",
+        "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "6e67f6e080d104973fe89a7903464c74d980edca",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/agent-skills@writing-guidelines",
+      "name": "writing-guidelines",
+      "description": "Review technical documentation against a defined writing handbook.",
+      "category": "writing",
+      "source": {
+        "repository": "vercel-labs/agent-skills",
+        "repository_url": "https://github.com/vercel-labs/agent-skills",
+        "skill_path": "skills/writing-guidelines",
+        "skill_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/writing-guidelines/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "63facf310252a990d154bed12b3dcdd295ba771a",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "id": "vercel-labs/skills@find-skills",
+      "name": "find-skills",
+      "description": "Search for available reusable agent capabilities.",
+      "category": "agents",
+      "source": {
+        "repository": "vercel-labs/skills",
+        "repository_url": "https://github.com/vercel-labs/skills",
+        "skill_path": "skills/find-skills",
+        "skill_url": "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "00abfade80501c39f98be417e03e062ca4f97123",
+        "verified_on": "2026-12-18"
+      },
+      "publisher_type": "first-party",
+      "license": null,
+      "compatibility": null
+    }
+  ],
+  "sources": [
+    {
+      "repository": "anthropics/skills",
+      "repository_license": null,
+      "license_url": null
+    },
+    {
+      "repository": "cloudflare/skills",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/cloudflare/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE"
+    },
+    {
+      "repository": "designed-by-ai/skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/designed-by-ai/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "expo/skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/expo/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "getsentry/skills",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/getsentry/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "googleworkspace/cli",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/googleworkspace/cli/blob/main/LICENSE"
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE"
+    },
+    {
+      "repository": "huggingface/skills",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/LICENSE.md"
+    },
+    {
+      "repository": "mattpocock/skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/mattpocock/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/microsoft/azure-skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "obra/superpowers",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/obra/superpowers/blob/main/LICENSE"
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "repository_license": null,
+      "license_url": null
+    },
+    {
+      "repository": "supabase/agent-skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/supabase/agent-skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "trailofbits/skills",
+      "repository_license": "CC-BY-SA-4.0",
+      "license_url": "https://github.com/trailofbits/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "vercel-labs/agent-browser",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/vercel-labs/agent-browser/blob/main/LICENSE"
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "repository_license": null,
+      "license_url": null
+    },
+    {
+      "repository": "vercel-labs/skills",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/vercel-labs/skills/blob/main/LICENSE"
+    }
+  ]
+}
