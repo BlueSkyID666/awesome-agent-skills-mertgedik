@@ -1,6 +1,9 @@
-# Awesome Agent Skills
+# Awesome Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Catalog checks](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml/badge.svg)](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml)
+[![Catalog checks](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/MertGedik35/awesome-agent-skills)](https://github.com/MertGedik35/awesome-agent-skills/stargazers)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **Discover useful Agent Skills, compare real adoption signals, and find the right capabilities for your next task.**
 
